@@ -6839,7 +6839,8 @@
    "sha256": "04bfa90be35568971bc5ee2d649df15a8873be26f3d8892012505b2152d48a91",
    "subcategory": "External debt by type",
    "subcategory_ar": "الدين الخارجي وفقا لنوع الدين",
-   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external___debt-2025-2026,-d-,xls.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external___debt-2025-2026,-d-,xls.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 140721,
@@ -6854,7 +6855,8 @@
    "sha256": "a444fc4663143128ca8868c049858809f7ab83bd970393e1433dcc99e36f549e",
    "subcategory": "External debt by type",
    "subcategory_ar": "الدين الخارجي وفقا لنوع الدين",
-   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external___debt_quarters,-d-,xls.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external___debt_quarters,-d-,xls.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 30692,
@@ -7097,6 +7099,21 @@
    "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external_debt-2024-2025q4,-d-,xls.xlsx"
   },
   {
+   "bytes": 41038,
+   "category": "External Debt",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "cb1df90295236c40",
+   "last_modified": "Wed, 25 Nov 2026 08:13:05 GMT",
+   "local": "data/raw/excel/cb1df90295236c40.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "d38990f16c3de5b5bd5ef2b26db2a6bf0e4ca270dee2cec706b0ce6382bbb4e5",
+   "subcategory": "External debt by type",
+   "subcategory_ar": "الدين الخارجي وفقا لنوع الدين",
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external_debt-2025-2026-june,-d-,xls.xlsx"
+  },
+  {
    "bytes": 35570,
    "category": "External Debt",
    "frequency": "Annual",
@@ -7109,7 +7126,38 @@
    "sha256": "67cca242b264fc60e2ee9d2d1eee41ac495fbb086f22a2c25ebe02ac6180a071",
    "subcategory": "External debt by type",
    "subcategory_ar": "الدين الخارجي وفقا لنوع الدين",
-   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external_debt______annual.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external_debt______annual.xlsx",
+   "withdrawn_on": "2026-11-29"
+  },
+  {
+   "bytes": 35873,
+   "category": "External Debt",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "711c516a68713e0d",
+   "last_modified": "Wed, 25 Nov 2026 08:13:05 GMT",
+   "local": "data/raw/excel/711c516a68713e0d.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "adc3e2e3724244678096ce9367b6b6a4d8295c8020274ab2bdbe5376803575fd",
+   "subcategory": "External debt by type",
+   "subcategory_ar": "الدين الخارجي وفقا لنوع الدين",
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external_debt_annual-2026.xlsx"
+  },
+  {
+   "bytes": 139404,
+   "category": "External Debt",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "4bdc974424dadb3c",
+   "last_modified": "Wed, 25 Nov 2026 08:13:06 GMT",
+   "local": "data/raw/excel/4bdc974424dadb3c.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "cd31070195a5e638a243e8788d2a9806472633a18497ce78cbe59a27de82bb39",
+   "subcategory": "External debt by type",
+   "subcategory_ar": "الدين الخارجي وفقا لنوع الدين",
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-and-indicators/external_debt_quarters-2026,-d-,xls.xlsx"
   },
   {
    "bytes": 29036,
@@ -7184,7 +7232,8 @@
    "sha256": "67e9fb18559b4b139077ef1c1006c267c2957aa99e5c451af643eca6276f8f44",
    "subcategory": "External Debt by Debtor Sector",
    "subcategory_ar": "الدين الخارجي حسب القطاع المدين",
-   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external-_debt-_by-_____debtor-2025-2026,-d-,xls.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external-_debt-_by-_____debtor-2025-2026,-d-,xls.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 29343,
@@ -7412,6 +7461,21 @@
    "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external-_debt-_by-_debtor-2024-2025q4,-d-,xls.xlsx"
   },
   {
+   "bytes": 48041,
+   "category": "External Debt",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "7a2eb7f40f8eaff9",
+   "last_modified": "Wed, 25 Nov 2026 07:43:48 GMT",
+   "local": "data/raw/excel/7a2eb7f40f8eaff9.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "489603c7bf7a310e5f47de62e69d779c1f5722e6b59f02aee3d4572f066d8c37",
+   "subcategory": "External Debt by Debtor Sector",
+   "subcategory_ar": "الدين الخارجي حسب القطاع المدين",
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external-_debt-_by-_debtor-2025-2026-june,-d-,xls.xlsx"
+  },
+  {
    "bytes": 29400,
    "category": "External Debt",
    "frequency": "Quarterly",
@@ -7514,7 +7578,8 @@
    "sha256": "a50b509f8ccbe46f0a9f3eecad663f0f429bb79cb65d9ea926b04499538bc1f8",
    "subcategory": "External Debt by Debtor Sector",
    "subcategory_ar": "الدين الخارجي حسب القطاع المدين",
-   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external_debt_by_debtor_____quarters.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external_debt_by_debtor_____quarters.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 31660,
@@ -7529,7 +7594,83 @@
    "sha256": "92462f797b28f670cd798a167d6f077de93b2f19dfe06c6d7e304f552b30dd66",
    "subcategory": "External Debt by Debtor Sector",
    "subcategory_ar": "الدين الخارجي حسب القطاع المدين",
-   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external_debt_by_debtor___annual-new.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external_debt_by_debtor___annual-new.xlsx",
+   "withdrawn_on": "2026-11-29"
+  },
+  {
+   "bytes": 31924,
+   "category": "External Debt",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "11fac910a32e8564",
+   "last_modified": "Wed, 25 Nov 2026 07:45:04 GMT",
+   "local": "data/raw/excel/11fac910a32e8564.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "b8d480b86561a3edc98060e025e14389b43b476e0cc211d4f7ece9c4a0d4c56d",
+   "subcategory": "External Debt by Debtor Sector",
+   "subcategory_ar": "الدين الخارجي حسب القطاع المدين",
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external_debt_by_debtor_annual-2026.xlsx"
+  },
+  {
+   "bytes": 1762861,
+   "category": "External Debt",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "1b7227e915d4b696",
+   "last_modified": "Wed, 25 Nov 2026 07:45:04 GMT",
+   "local": "data/raw/excel/1b7227e915d4b696.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "3bac4a07fb7964ae57265642a313b890b3ac1b6ba76c55486a0a3a02c1c9f7ce",
+   "subcategory": "External Debt by Debtor Sector",
+   "subcategory_ar": "الدين الخارجي حسب القطاع المدين",
+   "url": "/-/media/project/cbe/listing/time-series/external-debt/external-debt-by-debtor/external_debt_by_debtor_quarters-2026.xlsx"
+  },
+  {
+   "bytes": 26026,
+   "category": "Foreign Trade",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "6c48c87648c801e1",
+   "last_modified": "Thu, 26 Nov 2026 12:26:45 GMT",
+   "local": "data/raw/excel/6c48c87648c801e1.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "930d4a562eb7f3ea58381b82f2104391785efe4ea50a664663f98107bb1fe4b1",
+   "subcategory": "Exports by Geographical Distribution",
+   "subcategory_ar": "الصادرات حسب التوزيع الجغرافي",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution__annual.xlsx"
+  },
+  {
+   "bytes": 33856,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "f166f10ad2a06310",
+   "last_modified": "Thu, 26 Nov 2026 12:32:23 GMT",
+   "local": "data/raw/excel/f166f10ad2a06310.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "4241fbc28481701e1067e57bb8a5a7fb63e51772e75a9a9ba078f75cb4518d5b",
+   "subcategory": "Exports by Geographical Distribution",
+   "subcategory_ar": "الصادرات حسب التوزيع الجغرافي",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution__quarter-2025-2026.xlsx"
+  },
+  {
+   "bytes": 101306,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "438e6dd40592062f",
+   "last_modified": "Thu, 26 Nov 2026 12:32:01 GMT",
+   "local": "data/raw/excel/438e6dd40592062f.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "bd0c6719e0ff82f81bcdb49031194ac316f6fa1d0be8ecff5c63fe4f4fb5c7e1",
+   "subcategory": "Exports by Geographical Distribution",
+   "subcategory_ar": "الصادرات حسب التوزيع الجغرافي",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution__quarter.xlsx"
   },
   {
    "bytes": 24856,
@@ -7544,7 +7685,8 @@
    "sha256": "7c9849494f990ae4dd86194bfa5eee19675770c3a78ac2833f3f1894d28414f2",
    "subcategory": "Exports by Geographical Distribution",
    "subcategory_ar": "الصادرات حسب التوزيع الجغرافي",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution_annual.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution_annual.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 38537,
@@ -7709,7 +7851,8 @@
    "sha256": "407ff0e11d4f41b6a875c78138340fb6c1293cb18797e1929f6f4b8cc486e885",
    "subcategory": "Exports by Geographical Distribution",
    "subcategory_ar": "الصادرات حسب التوزيع الجغرافي",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution_quarter-2025-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution_quarter-2025-2026.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 100815,
@@ -7724,7 +7867,8 @@
    "sha256": "88c357b0e43247a8465b7b9bfb85178478db916e1a072f29b80c7cd58efaed8a",
    "subcategory": "Exports by Geographical Distribution",
    "subcategory_ar": "الصادرات حسب التوزيع الجغرافي",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution_quarter.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exports-by-geographical-distribution_quarter.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 29613,
@@ -7877,6 +8021,51 @@
    "url": "/-/media/project/cbe/listing/time-series/foreign-trade/exports-by-geographical-distribution/exportsbygeographicaldistribution_quarter2013-2014.xlsx"
   },
   {
+   "bytes": 32710,
+   "category": "Foreign Trade",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "309f643c80f3383e",
+   "last_modified": "Thu, 26 Nov 2026 12:33:05 GMT",
+   "local": "data/raw/excel/309f643c80f3383e.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "fe3c49614796bfcd678a7675fd5276f67c6cb1d33f508870b5b2372cd66fea57",
+   "subcategory": "Imports by Geographical Distribution",
+   "subcategory_ar": "الواردات حسب التوزيع الجغرافي",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution__annual.xlsx"
+  },
+  {
+   "bytes": 34908,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "768ac1fc3852a5dd",
+   "last_modified": "Thu, 26 Nov 2026 12:33:37 GMT",
+   "local": "data/raw/excel/768ac1fc3852a5dd.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "ea1aea3d9e0c395c7603cef0a8599b67e192f197a9043977a43800733679797b",
+   "subcategory": "Imports by Geographical Distribution",
+   "subcategory_ar": "الواردات حسب التوزيع الجغرافي",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution__quarter-2025-2026.xlsx"
+  },
+  {
+   "bytes": 166345,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "e880f303959018c0",
+   "last_modified": "Thu, 26 Nov 2026 12:33:22 GMT",
+   "local": "data/raw/excel/e880f303959018c0.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "3278c4d7a809c6554c5d621bdc289e7393cb92383542be9d0fd1f862a806b525",
+   "subcategory": "Imports by Geographical Distribution",
+   "subcategory_ar": "الواردات حسب التوزيع الجغرافي",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution__quarter.xlsx"
+  },
+  {
    "bytes": 31905,
    "category": "Foreign Trade",
    "frequency": "Annual",
@@ -7889,7 +8078,8 @@
    "sha256": "09e527167381d7547968c8df4c917e7a6af3f2c884369ff29354bd51162e98c0",
    "subcategory": "Imports by Geographical Distribution",
    "subcategory_ar": "الواردات حسب التوزيع الجغرافي",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution_annual.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution_annual.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 27050,
@@ -8054,7 +8244,8 @@
    "sha256": "a4089612b4c260600ea0b4898031e7f9f2b94955e8db127b8cb452bc9efa453f",
    "subcategory": "Imports by Geographical Distribution",
    "subcategory_ar": "الواردات حسب التوزيع الجغرافي",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution_quarter-2025-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution_quarter-2025-2026.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 165816,
@@ -8069,7 +8260,8 @@
    "sha256": "99e60b0c6ecf4173165d96b05b3e755b0da01450f0f4209649a856838c3811d3",
    "subcategory": "Imports by Geographical Distribution",
    "subcategory_ar": "الواردات حسب التوزيع الجغرافي",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution_quarter.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/imports-by-geographical-distribution_quarter.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 60678,
@@ -8222,6 +8414,21 @@
    "url": "/-/media/project/cbe/listing/time-series/foreign-trade/imports-by-geographical-distribution/importsbygeographicaldistribution_quarter2012-2013.xlsx"
   },
   {
+   "bytes": 229219,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "ca85b2c56dd9246e",
+   "last_modified": "Thu, 26 Nov 2026 12:34:16 GMT",
+   "local": "data/raw/excel/ca85b2c56dd9246e.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "590f6f32a29707fb731cf20d42a11739b97dda7a097ddc3f99591255dd076552",
+   "subcategory": "Main Merchandise Balances",
+   "subcategory_ar": "الموازين السلعية",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main__merchandise_quarter.xlsx"
+  },
+  {
    "bytes": 28577,
    "category": "Foreign Trade",
    "frequency": "Quarterly",
@@ -8237,6 +8444,36 @@
    "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise-quarter-2022-2023.xlsx"
   },
   {
+   "bytes": 37951,
+   "category": "Foreign Trade",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "5d471cc971498c31",
+   "last_modified": "Thu, 26 Nov 2026 12:33:59 GMT",
+   "local": "data/raw/excel/5d471cc971498c31.xlsx",
+   "period_label": "All Years (new)",
+   "period_label_ar": "جميع السنوات(جديد)",
+   "sha256": "88b0478179f0408300c68a7fd56d47f780825c9f5952b22c13a8aa464ac72c3d",
+   "subcategory": "Main Merchandise Balances",
+   "subcategory_ar": "الموازين السلعية",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise__annual---new.xlsx"
+  },
+  {
+   "bytes": 30241,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "2375240eca9d89c7",
+   "last_modified": "Thu, 26 Nov 2026 12:34:31 GMT",
+   "local": "data/raw/excel/2375240eca9d89c7.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "0844fa0bc4bc506c6a9f1aceac71e67c1ec50defa0dd289fc2ce468bd2d77780",
+   "subcategory": "Main Merchandise Balances",
+   "subcategory_ar": "الموازين السلعية",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise__quarter-2025-2026.xlsx"
+  },
+  {
    "bytes": 39246,
    "category": "Foreign Trade",
    "frequency": "Annual",
@@ -8249,7 +8486,8 @@
    "sha256": "bfbf6572b5c97fb18b53e243fdbad204d8e2ee2b7198cb3ddd175a7229f8bbf8",
    "subcategory": "Main Merchandise Balances",
    "subcategory_ar": "الموازين السلعية",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_annual---new.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_annual---new.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 44835,
@@ -8414,7 +8652,8 @@
    "sha256": "fdee732f97813e073f3291ea183e54871596735449309ac1f50df135a04dc8c4",
    "subcategory": "Main Merchandise Balances",
    "subcategory_ar": "الموازين السلعية",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_quarter-2025-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_quarter-2025-2026.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 227567,
@@ -8429,7 +8668,8 @@
    "sha256": "62fc797a63cc7688758a21f26a8b265e2d21de4b7cc0a02cdbe075eaa9837f70",
    "subcategory": "Main Merchandise Balances",
    "subcategory_ar": "الموازين السلعية",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_quarter.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_quarter.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 40658,
@@ -8582,6 +8822,51 @@
    "url": "/-/media/project/cbe/listing/time-series/foreign-trade/main-merchandise-balances/main_merchandise_quarter2014-2015.xlsx"
   },
   {
+   "bytes": 33355,
+   "category": "Foreign Trade",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "b44a0aae0ff7f8ed",
+   "last_modified": "Thu, 26 Nov 2026 11:39:57 GMT",
+   "local": "data/raw/excel/b44a0aae0ff7f8ed.xlsx",
+   "period_label": "All Years (new)",
+   "period_label_ar": "جميع السنوات (جديد)",
+   "sha256": "cfdad55746beddf5f05bfbcb41d1839d2b86f4723e5b4647d326c8d7954f8602",
+   "subcategory": "Payments for Merchandise Imports by Degree of Use",
+   "subcategory_ar": "المدفوعات عن الواردات السلعية حسب درجة الاستخدام",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports__annual---new.xlsx"
+  },
+  {
+   "bytes": 25425,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "45c660026bfd06ee",
+   "last_modified": "Thu, 26 Nov 2026 11:40:30 GMT",
+   "local": "data/raw/excel/45c660026bfd06ee.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "e22c84e150463bc9897664c086acec3a489b4814e45bc16d4daa891b5b592e9f",
+   "subcategory": "Payments for Merchandise Imports by Degree of Use",
+   "subcategory_ar": "المدفوعات عن الواردات السلعية حسب درجة الاستخدام",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports__quarter-2025-2026.xlsx"
+  },
+  {
+   "bytes": 134248,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "75cd069f533334e8",
+   "last_modified": "Thu, 26 Nov 2026 11:40:11 GMT",
+   "local": "data/raw/excel/75cd069f533334e8.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "13ae7cb3a865823c8f207c522ea62170a77396bc384676cc1cca96f13eea22b3",
+   "subcategory": "Payments for Merchandise Imports by Degree of Use",
+   "subcategory_ar": "المدفوعات عن الواردات السلعية حسب درجة الاستخدام",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports__quarter.xlsx"
+  },
+  {
    "bytes": 33372,
    "category": "Foreign Trade",
    "frequency": "Annual",
@@ -8594,7 +8879,8 @@
    "sha256": "4807312f8be0f93ef020b78fc88f3ba401c52e574cfe9bdcdff5099ecef6e94e",
    "subcategory": "Payments for Merchandise Imports by Degree of Use",
    "subcategory_ar": "المدفوعات عن الواردات السلعية حسب درجة الاستخدام",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports_annual---new.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports_annual---new.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 41239,
@@ -8789,7 +9075,8 @@
    "sha256": "eb2a4a401c44d71c21b9160e59ca5b642c5babc64291307535942306cef1e0c1",
    "subcategory": "Payments for Merchandise Imports by Degree of Use",
    "subcategory_ar": "المدفوعات عن الواردات السلعية حسب درجة الاستخدام",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports_quarter-2025-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports_quarter-2025-2026.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 133935,
@@ -8804,7 +9091,8 @@
    "sha256": "5b81d56c900b26a2515776cbd50dbb1d748c22b944d2d7e1fd598c67b9323a47",
    "subcategory": "Payments for Merchandise Imports by Degree of Use",
    "subcategory_ar": "المدفوعات عن الواردات السلعية حسب درجة الاستخدام",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports_quarter.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandise-imports_quarter.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 30703,
@@ -8942,6 +9230,51 @@
    "url": "/-/media/project/cbe/listing/time-series/foreign-trade/payments-for-merchandise-imports-by-degree-of-use/merchandiseimports_quarter2012-2013.xlsx"
   },
   {
+   "bytes": 15304,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "65660f3fe7daf952",
+   "last_modified": "Thu, 26 Nov 2026 12:35:20 GMT",
+   "local": "data/raw/excel/65660f3fe7daf952.xlsx",
+   "period_label": "2025-2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "86541c5a91f0c89325f55716b33e1aa4ea21e9465dcc7f28269d39acb4aae43d",
+   "subcategory": "Proceeds of Merchandise Exports by degree of Processing",
+   "subcategory_ar": "حصيله الصادرات السلعية حسب درجة التصنيع",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports__quarter-2025-2026.xlsx"
+  },
+  {
+   "bytes": 113061,
+   "category": "Foreign Trade",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "e15aab6549888e3b",
+   "last_modified": "Thu, 26 Nov 2026 12:35:06 GMT",
+   "local": "data/raw/excel/e15aab6549888e3b.xlsx",
+   "period_label": "All years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "e17cdbb66ffeca17f82e34753cf302b0c1218312e1dc20e616cf309b3297d8fc",
+   "subcategory": "Proceeds of Merchandise Exports by degree of Processing",
+   "subcategory_ar": "حصيله الصادرات السلعية حسب درجة التصنيع",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports__quarter.xlsx"
+  },
+  {
+   "bytes": 27291,
+   "category": "Foreign Trade",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "f433ae3ed8f4304b",
+   "last_modified": "Thu, 26 Nov 2026 12:34:52 GMT",
+   "local": "data/raw/excel/f433ae3ed8f4304b.xlsx",
+   "period_label": "All Years (new)",
+   "period_label_ar": "جميع السنوات (جديد)",
+   "sha256": "0dac456b4292f14eabafe0709594107f699394d961ca26e043d32efbd8798bf2",
+   "subcategory": "Proceeds of Merchandise Exports by degree of Processing",
+   "subcategory_ar": "حصيله الصادرات السلعية حسب درجة التصنيع",
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_annual----new.xlsx"
+  },
+  {
    "bytes": 26329,
    "category": "Foreign Trade",
    "frequency": "Annual",
@@ -8954,7 +9287,8 @@
    "sha256": "5ad613b1d51464194251ce8df6f93f44a9df1aaf30f1de7a213e412c1b62fdd7",
    "subcategory": "Proceeds of Merchandise Exports by degree of Processing",
    "subcategory_ar": "حصيله الصادرات السلعية حسب درجة التصنيع",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_annual---new.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_annual---new.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 31896,
@@ -9134,7 +9468,8 @@
    "sha256": "935e5d87597fb65f1df290710555f2529fd7057f5b1e3077a7eea7a5a021a1b4",
    "subcategory": "Proceeds of Merchandise Exports by degree of Processing",
    "subcategory_ar": "حصيله الصادرات السلعية حسب درجة التصنيع",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_quarter-2025-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_quarter-2025-2026.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 112765,
@@ -9149,7 +9484,8 @@
    "sha256": "8411a0e3fcb73b210e97c9ed5cc1ba78e16f7dea9e560901db5acdecb0e1adb5",
    "subcategory": "Proceeds of Merchandise Exports by degree of Processing",
    "subcategory_ar": "حصيله الصادرات السلعية حسب درجة التصنيع",
-   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_quarter.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/foreign-trade/proceeds-of-merchandise-exports-by-degree-of-processing/merchandise-exports_quarter.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 34604,
@@ -12869,7 +13205,8 @@
    "sha256": "1abd3b742c6c9f193c763732da6e31c5b7c129095ef86d8c2cc8f76ee8e5f556",
    "subcategory": "Net Foreign Direct Investment",
    "subcategory_ar": "صافي الاستثمار الأجنبي المباشر",
-   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net__foreign_direct_investment_in_egypt_fdi_by_country-_quarters.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net__foreign_direct_investment_in_egypt_fdi_by_country-_quarters.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 20308,
@@ -12944,7 +13281,53 @@
    "sha256": "01e03e00ba1b14ca6a1553501e63289205a56056c728cb39190867f33360666a",
    "subcategory": "Net Foreign Direct Investment",
    "subcategory_ar": "صافي الاستثمار الأجنبي المباشر",
-   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country-2025-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country-2025-2026.xlsx",
+   "withdrawn_on": "2026-11-29"
+  },
+  {
+   "bytes": 175100,
+   "category": "Net Foreign Direct Investment",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "29722ad0e21ac16b",
+   "last_modified": "Wed, 25 Nov 2026 07:47:12 GMT",
+   "local": "data/raw/excel/29722ad0e21ac16b.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "33724b68f6d9ffc08e9c88348300d8529600a150d3b9360562a44de6a6a97387",
+   "subcategory": "Net Foreign Direct Investment",
+   "subcategory_ar": "صافي الاستثمار الأجنبي المباشر",
+   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country-_quarters4-2026.xlsx"
+  },
+  {
+   "bytes": 21552,
+   "category": "Net Foreign Direct Investment",
+   "frequency": "Quarterly",
+   "frequency_ar": "ربع سنوي",
+   "id": "961fd27b5032d83c",
+   "last_modified": "Wed, 25 Nov 2026 07:47:12 GMT",
+   "local": "data/raw/excel/961fd27b5032d83c.xlsx",
+   "period_label": "2025/2026",
+   "period_label_ar": "2025/2026",
+   "sha256": "98cf5a518bf8ee8f7ebf51b608b32d5431e7c273a3dc931deb1d23835fe99395",
+   "subcategory": "Net Foreign Direct Investment",
+   "subcategory_ar": "صافي الاستثمار الأجنبي المباشر",
+   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country-june-2025-2026.xlsx"
+  },
+  {
+   "bytes": 45333,
+   "category": "Net Foreign Direct Investment",
+   "frequency": "Annual",
+   "frequency_ar": "السنوي",
+   "id": "661a24417c117358",
+   "last_modified": "Wed, 25 Nov 2026 07:47:13 GMT",
+   "local": "data/raw/excel/661a24417c117358.xlsx",
+   "period_label": "All Years",
+   "period_label_ar": "جميع السنوات",
+   "sha256": "3be777b9b5d029dffbbad9867b72c6cfc47a56b57b3797902b86e5ebc78a86bf",
+   "subcategory": "Net Foreign Direct Investment",
+   "subcategory_ar": "صافي الاستثمار الأجنبي المباشر",
+   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country_-annual-2026,-d-,xls.xlsx"
   },
   {
    "bytes": 43117,
@@ -12959,7 +13342,8 @@
    "sha256": "9b4f800e1c21f6557ee6c8c75f014f1dd8a2bc90bedda11b5c75cbe3b44f97a6",
    "subcategory": "Net Foreign Direct Investment",
    "subcategory_ar": "صافي الاستثمار الأجنبي المباشر",
-   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country_new-annual,-d-,xls.xlsx"
+   "url": "/-/media/project/cbe/listing/time-series/net-foreign-direct-investment/net_foreign_direct_investment_in_egypt_(fdi)_by_country_new-annual,-d-,xls.xlsx",
+   "withdrawn_on": "2026-11-29"
   },
   {
    "bytes": 31795,
@@ -14762,5 +15146,5 @@
    "url": "/-/media/project/cbe/listing/time-series/tourism/number-of-tourists/numberoftourists.xlsx"
   }
  ],
- "withdrawn": 3
+ "withdrawn": 27
 }
