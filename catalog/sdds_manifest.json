@@ -101,24 +101,26 @@
    "url": "/-/media/project/cbe/listing/sdds/sdds-files/i_officialreserveassets-oct-2026.xlsx"
   },
   {
-   "bytes": 140426,
+   "bytes": 140898,
+   "changed_on": "2026-12-06",
    "key": "ii-predetermined-short-term-net-drains-on-foreign-currency",
-   "last_modified": "Sun, 19 Jul 2026 15:42:19 GMT",
+   "last_modified": "Wed, 02 Dec 2026 14:37:02 GMT",
    "local": "data/raw/sdds/ii-predetermined-short-term-net-drains-on-foreign-currency.xlsx",
    "section": "International Reserves",
-   "sha256": "1be22675a42a2294c8ac98bd91febb0fc95806be714c7a16cf895badca4d8b0a",
+   "sha256": "df1624ba06a2affefbe9a029d7611e71f4662a67a9522ad7db55ad6aa772b418",
    "title": "II. Predetermined Short-term Net Drains on Foreign Currency Assets",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/ii_predetermined_short-term_net_drains_on_foreign_currency_assets_sdds-may-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/ii_predetermined_short-term_net_drains_on_foreign_currency_assets_sdds-august-2026.xlsx"
   },
   {
-   "bytes": 220821,
+   "bytes": 222516,
+   "changed_on": "2026-12-06",
    "key": "iii-contingent-short-term-net-drains-on-foreign-currency",
-   "last_modified": "Sun, 19 Jul 2026 15:42:20 GMT",
+   "last_modified": "Wed, 02 Dec 2026 14:37:02 GMT",
    "local": "data/raw/sdds/iii-contingent-short-term-net-drains-on-foreign-currency.xlsx",
    "section": "International Reserves",
-   "sha256": "5b9d99f411b521d50b9d60a017b43d2834e2ff9872815a978e0bb8503c1cae3e",
+   "sha256": "2a321e74bf1683dba6dbefb76c64e113c0fa316b0ba2ab7402be2c9ec422cab7",
    "title": "III. Contingent Short-term Net Drains on Foreign Currency Assets",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/iii_contingent_short_term_net_drains_on_foreign_currency_assets_sdds-may-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/iii_contingent_short_term_net_drains_on_foreign_currency_assets_sdds-august-2026.xlsx"
   },
   {
    "bytes": 53959,
@@ -154,14 +156,15 @@
    "url": "/-/media/project/cbe/listing/sdds/sdds-files/reserve-money-(m0)-october-2026-preliminary.xlsx"
   },
   {
-   "bytes": 151812,
+   "bytes": 151800,
+   "changed_on": "2026-12-06",
    "key": "v-predetermined-short-term-net-flows-affecting-the-official",
-   "last_modified": "Sun, 19 Jul 2026 15:42:21 GMT",
+   "last_modified": "Wed, 02 Dec 2026 14:37:03 GMT",
    "local": "data/raw/sdds/v-predetermined-short-term-net-flows-affecting-the-official.xlsx",
    "section": "International Reserves",
-   "sha256": "c3fc5354e3cdbc0b2a8868017a92678c09e8e9d3107d344a47afe8f4a68c9dc6",
+   "sha256": "293f72d5296faae64dbd263bfe72d59840ff1f38a0fdaffaf57a901609cd3eaa",
    "title": "v. Predetermined Short-term Net Flows Affecting the Official Reserves",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/v_predeterminedshort-may-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/v_predeterminedshort-august-2026.xlsx"
   }
  ],
  "source": "https://www.cbe.org.eg/en/economic-research/sdds",
