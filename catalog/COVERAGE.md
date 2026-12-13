@@ -4,16 +4,16 @@ _Generated from `data/clean/series/`. See `catalog/last_run.json` for the
 run timestamp -- keeping it out of here means this file only changes when
 the coverage actually does._
 
-**3777 series, 515,428 observations.**
+**3777 series, 515,522 observations.**
 
 | Series | Coverage | n | Latest | Unit |
 |---|---|---|---|---|
-| `EG.CONIA.IDX.180D` | 2017-07-02 to 2026-12-10 | 2,296 | 20.7517 | percent per annum |
-| `EG.CONIA.IDX.30D` | 2017-01-31 to 2026-12-10 | 2,396 | 20.5633 | percent per annum |
-| `EG.CONIA.IDX.90D` | 2017-04-02 to 2026-12-10 | 2,353 | 20.3035 | percent per annum |
-| `EG.CONIA.IDX.LEVEL` | 2017-01-02 to 2026-12-10 | 2,416 | 5512.91 | index |
-| `EG.CONIA.ON.RATE` | 2016-12-29 to 2026-12-09 | 2,416 | 20.443 | percent per annum |
-| `EG.CONIA.ON.VOL` | 2016-12-29 to 2026-12-09 | 2,416 | 31225.6 | EGP million |
+| `EG.CONIA.IDX.180D` | 2017-07-02 to 2026-12-13 | 2,297 | 20.7643 | percent per annum |
+| `EG.CONIA.IDX.30D` | 2017-01-31 to 2026-12-13 | 2,397 | 20.5669 | percent per annum |
+| `EG.CONIA.IDX.90D` | 2017-04-02 to 2026-12-13 | 2,354 | 20.3423 | percent per annum |
+| `EG.CONIA.IDX.LEVEL` | 2017-01-02 to 2026-12-13 | 2,417 | 5522.33 | index |
+| `EG.CONIA.ON.RATE` | 2016-12-29 to 2026-12-10 | 2,417 | 20.507 | percent per annum |
+| `EG.CONIA.ON.VOL` | 2016-12-29 to 2026-12-10 | 2,417 | 34230.7 | EGP million |
 | `EG.CPI.CORE.MOM` | 2005-01-01 to 2026-11-01 | 263 | 1.9 | percent |
 | `EG.CPI.CORE.YOY` | 2005-01-01 to 2026-11-01 | 263 | 14.3 | percent |
 | `EG.CPI.FRVEG.MOM` | 2005-01-01 to 2026-11-01 | 263 | 1.5 | percent |
@@ -24,61 +24,61 @@ the coverage actually does._
 | `EG.CPI.REG.MOM` | 2005-01-01 to 2026-11-01 | 263 | 1 | percent |
 | `EG.CPI.REG.YOY` | 2005-01-01 to 2026-11-01 | 263 | 10.4 | percent |
 | `EG.EXT.REMIT.FYTD` | 2025-05-31 to 2026-05-31 | 6 | 43100 | USD million |
-| `EG.FX.IBK.WAVG` | 2004-12-23 to 2026-12-10 | 5,372 | 54.2565 | EGP per USD |
-| `EG.FX.MKT.AED.BUY` | 2014-11-25 to 2026-12-10 | 2,875 | 14.7546 | EGP per unit of foreign currency |
-| `EG.FX.MKT.AED.SELL` | 2014-11-25 to 2026-12-10 | 2,875 | 14.7867 | EGP per unit of foreign currency |
-| `EG.FX.MKT.CHF.BUY` | 2014-11-25 to 2026-12-10 | 2,875 | 63.0961 | EGP per unit of foreign currency |
-| `EG.FX.MKT.CHF.SELL` | 2014-11-25 to 2026-12-10 | 2,875 | 63.7918 | EGP per unit of foreign currency |
-| `EG.FX.MKT.CNY.BUY` | 2014-11-25 to 2026-12-10 | 2,876 | 8.1215 | EGP per unit of foreign currency |
-| `EG.FX.MKT.CNY.SELL` | 2014-11-25 to 2026-12-10 | 2,876 | 8.1405 | EGP per unit of foreign currency |
-| `EG.FX.MKT.EUR.BUY` | 2014-11-25 to 2026-12-10 | 2,876 | 58.7849 | EGP per unit of foreign currency |
-| `EG.FX.MKT.EUR.SELL` | 2014-11-25 to 2026-12-10 | 2,876 | 59.1703 | EGP per unit of foreign currency |
-| `EG.FX.MKT.GBP.BUY` | 2014-11-25 to 2026-12-10 | 2,876 | 70.5028 | EGP per unit of foreign currency |
-| `EG.FX.MKT.GBP.SELL` | 2014-11-25 to 2026-12-10 | 2,876 | 70.8772 | EGP per unit of foreign currency |
-| `EG.FX.MKT.JPY100.BUY` | 2014-11-25 to 2026-12-10 | 2,875 | 33.6205 | EGP per unit of foreign currency |
-| `EG.FX.MKT.JPY100.SELL` | 2014-11-25 to 2026-12-10 | 2,875 | 33.7789 | EGP per unit of foreign currency |
-| `EG.FX.MKT.KWD.BUY` | 2014-11-25 to 2026-12-10 | 2,876 | 175.205 | EGP per unit of foreign currency |
-| `EG.FX.MKT.KWD.SELL` | 2014-11-25 to 2026-12-10 | 2,876 | 175.471 | EGP per unit of foreign currency |
-| `EG.FX.MKT.SAR.BUY` | 2014-11-25 to 2026-12-10 | 2,875 | 14.4359 | EGP per unit of foreign currency |
-| `EG.FX.MKT.SAR.SELL` | 2014-11-25 to 2026-12-10 | 2,875 | 14.4618 | EGP per unit of foreign currency |
-| `EG.FX.MKT.USD.BUY` | 2014-11-25 to 2026-12-10 | 2,877 | 54.1996 | EGP per unit of foreign currency |
-| `EG.FX.MKT.USD.SELL` | 2014-11-25 to 2026-12-10 | 2,877 | 54.2996 | EGP per unit of foreign currency |
-| `EG.FX.OFF.AED.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 14.7537 | EGP per unit of foreign currency |
-| `EG.FX.OFF.AED.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 14.7918 | EGP per unit of foreign currency |
-| `EG.FX.OFF.AUD.BUY` | 2005-01-02 to 2026-12-10 | 5,249 | 35.6877 | EGP per unit of foreign currency |
-| `EG.FX.OFF.AUD.SELL` | 2005-01-02 to 2026-12-10 | 5,249 | 35.7843 | EGP per unit of foreign currency |
-| `EG.FX.OFF.BHD.BUY` | 2005-01-02 to 2026-12-10 | 5,249 | 143.702 | EGP per unit of foreign currency |
-| `EG.FX.OFF.BHD.SELL` | 2005-01-02 to 2026-12-10 | 5,249 | 144.108 | EGP per unit of foreign currency |
-| `EG.FX.OFF.CAD.BUY` | 2005-01-02 to 2026-12-10 | 5,249 | 37.8561 | EGP per unit of foreign currency |
-| `EG.FX.OFF.CAD.SELL` | 2005-01-02 to 2026-12-10 | 5,249 | 37.9608 | EGP per unit of foreign currency |
-| `EG.FX.OFF.CHF.BUY` | 2005-01-02 to 2026-12-10 | 5,249 | 63.0745 | EGP per unit of foreign currency |
-| `EG.FX.OFF.CHF.SELL` | 2005-01-02 to 2026-12-10 | 5,249 | 63.2577 | EGP per unit of foreign currency |
-| `EG.FX.OFF.CNY.BUY` | 2006-08-26 to 2026-12-10 | 4,547 | 8.121 | EGP per unit of foreign currency |
-| `EG.FX.OFF.CNY.SELL` | 2006-08-26 to 2026-12-10 | 4,547 | 8.1426 | EGP per unit of foreign currency |
-| `EG.FX.OFF.DKK.BUY` | 2005-01-02 to 2026-12-10 | 5,248 | 7.8738 | EGP per unit of foreign currency |
-| `EG.FX.OFF.DKK.SELL` | 2005-01-02 to 2026-12-10 | 5,248 | 7.8958 | EGP per unit of foreign currency |
-| `EG.FX.OFF.EUR.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 58.8528 | EGP per unit of foreign currency |
-| `EG.FX.OFF.EUR.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 59.0086 | EGP per unit of foreign currency |
-| `EG.FX.OFF.GBP.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 70.5193 | EGP per unit of foreign currency |
-| `EG.FX.OFF.GBP.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 70.7158 | EGP per unit of foreign currency |
-| `EG.FX.OFF.JOD.BUY` | 2005-01-02 to 2026-12-10 | 5,248 | 76.3201 | EGP per unit of foreign currency |
-| `EG.FX.OFF.JOD.SELL` | 2005-01-02 to 2026-12-10 | 5,248 | 76.7312 | EGP per unit of foreign currency |
-| `EG.FX.OFF.JPY100.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 33.6149 | EGP per unit of foreign currency |
-| `EG.FX.OFF.JPY100.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 33.705 | EGP per unit of foreign currency |
-| `EG.FX.OFF.KWD.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 175.108 | EGP per unit of foreign currency |
-| `EG.FX.OFF.KWD.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 175.613 | EGP per unit of foreign currency |
-| `EG.FX.OFF.NOK.BUY` | 2005-01-02 to 2026-12-10 | 5,248 | 5.5284 | EGP per unit of foreign currency |
-| `EG.FX.OFF.NOK.SELL` | 2005-01-02 to 2026-12-10 | 5,248 | 5.5454 | EGP per unit of foreign currency |
-| `EG.FX.OFF.OMR.BUY` | 2005-01-02 to 2026-12-10 | 5,249 | 140.735 | EGP per unit of foreign currency |
-| `EG.FX.OFF.OMR.SELL` | 2005-01-02 to 2026-12-10 | 5,249 | 141.109 | EGP per unit of foreign currency |
-| `EG.FX.OFF.QAR.BUY` | 2005-01-02 to 2026-12-10 | 5,249 | 14.8446 | EGP per unit of foreign currency |
-| `EG.FX.OFF.QAR.SELL` | 2005-01-02 to 2026-12-10 | 5,249 | 14.9365 | EGP per unit of foreign currency |
-| `EG.FX.OFF.SAR.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 14.4311 | EGP per unit of foreign currency |
-| `EG.FX.OFF.SAR.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 14.4695 | EGP per unit of foreign currency |
-| `EG.FX.OFF.SEK.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 5.2209 | EGP per unit of foreign currency |
-| `EG.FX.OFF.SEK.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 5.2368 | EGP per unit of foreign currency |
-| `EG.FX.OFF.USD.BUY` | 2005-01-02 to 2026-12-10 | 5,250 | 54.1873 | EGP per unit of foreign currency |
-| `EG.FX.OFF.USD.SELL` | 2005-01-02 to 2026-12-10 | 5,250 | 54.3257 | EGP per unit of foreign currency |
+| `EG.FX.IBK.WAVG` | 2004-12-23 to 2026-12-13 | 5,373 | 54.0131 | EGP per USD |
+| `EG.FX.MKT.AED.BUY` | 2014-11-25 to 2026-12-13 | 2,876 | 14.6891 | EGP per unit of foreign currency |
+| `EG.FX.MKT.AED.SELL` | 2014-11-25 to 2026-12-13 | 2,876 | 14.7159 | EGP per unit of foreign currency |
+| `EG.FX.MKT.CHF.BUY` | 2014-11-25 to 2026-12-13 | 2,876 | 62.3158 | EGP per unit of foreign currency |
+| `EG.FX.MKT.CHF.SELL` | 2014-11-25 to 2026-12-13 | 2,876 | 63.1978 | EGP per unit of foreign currency |
+| `EG.FX.MKT.CNY.BUY` | 2014-11-25 to 2026-12-13 | 2,877 | 8.0758 | EGP per unit of foreign currency |
+| `EG.FX.MKT.CNY.SELL` | 2014-11-25 to 2026-12-13 | 2,877 | 8.094 | EGP per unit of foreign currency |
+| `EG.FX.MKT.EUR.BUY` | 2014-11-25 to 2026-12-13 | 2,877 | 58.0589 | EGP per unit of foreign currency |
+| `EG.FX.MKT.EUR.SELL` | 2014-11-25 to 2026-12-13 | 2,877 | 58.6422 | EGP per unit of foreign currency |
+| `EG.FX.MKT.GBP.BUY` | 2014-11-25 to 2026-12-13 | 2,877 | 69.5887 | EGP per unit of foreign currency |
+| `EG.FX.MKT.GBP.SELL` | 2014-11-25 to 2026-12-13 | 2,877 | 70.1176 | EGP per unit of foreign currency |
+| `EG.FX.MKT.JPY100.BUY` | 2014-11-25 to 2026-12-13 | 2,876 | 33.3661 | EGP per unit of foreign currency |
+| `EG.FX.MKT.JPY100.SELL` | 2014-11-25 to 2026-12-13 | 2,876 | 33.5754 | EGP per unit of foreign currency |
+| `EG.FX.MKT.KWD.BUY` | 2014-11-25 to 2026-12-13 | 2,877 | 174.408 | EGP per unit of foreign currency |
+| `EG.FX.MKT.KWD.SELL` | 2014-11-25 to 2026-12-13 | 2,877 | 174.872 | EGP per unit of foreign currency |
+| `EG.FX.MKT.SAR.BUY` | 2014-11-25 to 2026-12-13 | 2,876 | 14.3706 | EGP per unit of foreign currency |
+| `EG.FX.MKT.SAR.SELL` | 2014-11-25 to 2026-12-13 | 2,876 | 14.3965 | EGP per unit of foreign currency |
+| `EG.FX.MKT.USD.BUY` | 2014-11-25 to 2026-12-13 | 2,878 | 53.9531 | EGP per unit of foreign currency |
+| `EG.FX.MKT.USD.SELL` | 2014-11-25 to 2026-12-13 | 2,878 | 54.0531 | EGP per unit of foreign currency |
+| `EG.FX.OFF.AED.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 14.6865 | EGP per unit of foreign currency |
+| `EG.FX.OFF.AED.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 14.724 | EGP per unit of foreign currency |
+| `EG.FX.OFF.AUD.BUY` | 2005-01-02 to 2026-12-13 | 5,250 | 35.183 | EGP per unit of foreign currency |
+| `EG.FX.OFF.AUD.SELL` | 2005-01-02 to 2026-12-13 | 5,250 | 35.2934 | EGP per unit of foreign currency |
+| `EG.FX.OFF.BHD.BUY` | 2005-01-02 to 2026-12-13 | 5,250 | 143.072 | EGP per unit of foreign currency |
+| `EG.FX.OFF.BHD.SELL` | 2005-01-02 to 2026-12-13 | 5,250 | 143.47 | EGP per unit of foreign currency |
+| `EG.FX.OFF.CAD.BUY` | 2005-01-02 to 2026-12-13 | 5,250 | 37.5062 | EGP per unit of foreign currency |
+| `EG.FX.OFF.CAD.SELL` | 2005-01-02 to 2026-12-13 | 5,250 | 37.6034 | EGP per unit of foreign currency |
+| `EG.FX.OFF.CHF.BUY` | 2005-01-02 to 2026-12-13 | 5,250 | 62.4944 | EGP per unit of foreign currency |
+| `EG.FX.OFF.CHF.SELL` | 2005-01-02 to 2026-12-13 | 5,250 | 62.6737 | EGP per unit of foreign currency |
+| `EG.FX.OFF.CNY.BUY` | 2006-08-26 to 2026-12-13 | 4,548 | 8.0732 | EGP per unit of foreign currency |
+| `EG.FX.OFF.CNY.SELL` | 2006-08-26 to 2026-12-13 | 4,548 | 8.095 | EGP per unit of foreign currency |
+| `EG.FX.OFF.DKK.BUY` | 2005-01-02 to 2026-12-13 | 5,249 | 7.7815 | EGP per unit of foreign currency |
+| `EG.FX.OFF.DKK.SELL` | 2005-01-02 to 2026-12-13 | 5,249 | 7.8022 | EGP per unit of foreign currency |
+| `EG.FX.OFF.EUR.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 58.1637 | EGP per unit of foreign currency |
+| `EG.FX.OFF.EUR.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 58.3265 | EGP per unit of foreign currency |
+| `EG.FX.OFF.GBP.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 69.7025 | EGP per unit of foreign currency |
+| `EG.FX.OFF.GBP.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 69.8945 | EGP per unit of foreign currency |
+| `EG.FX.OFF.JOD.BUY` | 2005-01-02 to 2026-12-13 | 5,249 | 75.9791 | EGP per unit of foreign currency |
+| `EG.FX.OFF.JOD.SELL` | 2005-01-02 to 2026-12-13 | 5,249 | 76.3858 | EGP per unit of foreign currency |
+| `EG.FX.OFF.JPY100.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 33.4253 | EGP per unit of foreign currency |
+| `EG.FX.OFF.JPY100.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 33.5117 | EGP per unit of foreign currency |
+| `EG.FX.OFF.KWD.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 174.326 | EGP per unit of foreign currency |
+| `EG.FX.OFF.KWD.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 174.822 | EGP per unit of foreign currency |
+| `EG.FX.OFF.NOK.BUY` | 2005-01-02 to 2026-12-13 | 5,249 | 5.4224 | EGP per unit of foreign currency |
+| `EG.FX.OFF.NOK.SELL` | 2005-01-02 to 2026-12-13 | 5,249 | 5.4382 | EGP per unit of foreign currency |
+| `EG.FX.OFF.OMR.BUY` | 2005-01-02 to 2026-12-13 | 5,250 | 140.117 | EGP per unit of foreign currency |
+| `EG.FX.OFF.OMR.SELL` | 2005-01-02 to 2026-12-13 | 5,250 | 140.836 | EGP per unit of foreign currency |
+| `EG.FX.OFF.QAR.BUY` | 2005-01-02 to 2026-12-13 | 5,250 | 14.7977 | EGP per unit of foreign currency |
+| `EG.FX.OFF.QAR.SELL` | 2005-01-02 to 2026-12-13 | 5,250 | 14.8371 | EGP per unit of foreign currency |
+| `EG.FX.OFF.SAR.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 14.3677 | EGP per unit of foreign currency |
+| `EG.FX.OFF.SAR.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 14.4047 | EGP per unit of foreign currency |
+| `EG.FX.OFF.SEK.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 5.1637 | EGP per unit of foreign currency |
+| `EG.FX.OFF.SEK.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 5.1782 | EGP per unit of foreign currency |
+| `EG.FX.OFF.USD.BUY` | 2005-01-02 to 2026-12-13 | 5,251 | 53.9451 | EGP per unit of foreign currency |
+| `EG.FX.OFF.USD.SELL` | 2005-01-02 to 2026-12-13 | 5,251 | 54.0811 | EGP per unit of foreign currency |
 | `EG.IBK.BW.GT1M` | 2010-07-26 to 2026-11-09 | 158 | 20.673 | percent per annum |
 | `EG.IBK.BW.LT1M` | 2010-07-12 to 2026-12-07 | 421 | 20.346 | percent per annum |
 | `EG.IBK.BW.LT1W` | 2010-07-12 to 2026-12-07 | 425 | 20.405 | percent per annum |
@@ -94,16 +94,16 @@ the coverage actually does._
 | `EG.IBK.BW.W1` | 2010-07-12 to 2026-12-07 | 422 | 20.539 | percent per annum |
 | `EG.IBK.D.GT1M` | 2010-07-14 to 2026-11-01 | 222 | 20.673 | percent per annum |
 | `EG.IBK.D.LT1M` | 2010-06-29 to 2026-12-08 | 1,796 | 20.596 | percent per annum |
-| `EG.IBK.D.LT1W` | 2010-06-29 to 2026-12-09 | 2,283 | 20.467 | percent per annum |
+| `EG.IBK.D.LT1W` | 2010-06-29 to 2026-12-10 | 2,284 | 20.496 | percent per annum |
 | `EG.IBK.D.M1` | 2010-09-15 to 2026-11-03 | 213 | 20.65 | percent per annum |
-| `EG.IBK.D.ON` | 2010-06-29 to 2026-12-09 | 3,990 | 20.452 | percent per annum |
-| `EG.IBK.D.VOL.GT1M` | 2010-06-29 to 2026-12-09 | 4,000 | 0 | EGP million |
-| `EG.IBK.D.VOL.LT1M` | 2010-06-29 to 2026-12-09 | 4,000 | 0 | EGP million |
-| `EG.IBK.D.VOL.LT1W` | 2010-06-29 to 2026-12-09 | 4,000 | 3000 | EGP million |
-| `EG.IBK.D.VOL.M1` | 2010-06-29 to 2026-12-09 | 4,000 | 0 | EGP million |
-| `EG.IBK.D.VOL.ON` | 2010-06-29 to 2026-12-09 | 4,000 | 44608 | EGP million |
-| `EG.IBK.D.VOL.TOTAL` | 2010-06-29 to 2026-12-09 | 4,000 | 47608 | EGP million |
-| `EG.IBK.D.VOL.W1` | 2010-06-29 to 2026-12-09 | 4,000 | 0 | EGP million |
+| `EG.IBK.D.ON` | 2010-06-29 to 2026-12-10 | 3,991 | 20.5 | percent per annum |
+| `EG.IBK.D.VOL.GT1M` | 2010-06-29 to 2026-12-10 | 4,001 | 0 | EGP million |
+| `EG.IBK.D.VOL.LT1M` | 2010-06-29 to 2026-12-10 | 4,001 | 0 | EGP million |
+| `EG.IBK.D.VOL.LT1W` | 2010-06-29 to 2026-12-10 | 4,001 | 6200 | EGP million |
+| `EG.IBK.D.VOL.M1` | 2010-06-29 to 2026-12-10 | 4,001 | 0 | EGP million |
+| `EG.IBK.D.VOL.ON` | 2010-06-29 to 2026-12-10 | 4,001 | 48901 | EGP million |
+| `EG.IBK.D.VOL.TOTAL` | 2010-06-29 to 2026-12-10 | 4,001 | 55101 | EGP million |
+| `EG.IBK.D.VOL.W1` | 2010-06-29 to 2026-12-10 | 4,001 | 0 | EGP million |
 | `EG.IBK.D.W1` | 2010-06-29 to 2026-12-08 | 2,305 | 20.529 | percent per annum |
 | `EG.RATE.DISCOUNT` | 1991-01-03 to 2026-11-01 | 113 | 20.5 | percent per annum |
 | `EG.RATE.MAIN` | 2014-07-20 to 2026-11-01 | 32 | 20.5 | percent per annum |
@@ -199,42 +199,42 @@ the coverage actually does._
 | `EG.TB.EGP.12M.YLD.MAX` | 2004-04-06 to 2026-12-15 | 1,038 | 26.49 | percent per annum |
 | `EG.TB.EGP.12M.YLD.MIN` | 2004-04-06 to 2026-12-15 | 1,038 | 25.109 | percent per annum |
 | `EG.TB.EGP.12M.YLD.WAVG` | 2004-04-06 to 2026-12-15 | 1,038 | 26.436 | percent per annum |
-| `EG.TB.EGP.3M.AMT.ACC` | 2002-06-27 to 2026-12-08 | 1,078 | 6.25194e+10 | EGP |
-| `EG.TB.EGP.3M.AMT.SUB` | 2002-06-27 to 2026-12-08 | 1,078 | 1.43748e+11 | EGP |
-| `EG.TB.EGP.3M.BIDCOVER` | 2002-06-27 to 2026-12-08 | 1,078 | 2.2993 | ratio |
-| `EG.TB.EGP.3M.YLD.MAX` | 2002-06-27 to 2026-12-08 | 1,078 | 25.189 | percent per annum |
-| `EG.TB.EGP.3M.YLD.MIN` | 2002-06-27 to 2026-12-08 | 1,078 | 24.8 | percent per annum |
-| `EG.TB.EGP.3M.YLD.WAVG` | 2002-06-27 to 2026-12-08 | 1,078 | 25.13 | percent per annum |
+| `EG.TB.EGP.3M.AMT.ACC` | 2002-06-27 to 2026-12-15 | 1,079 | 7.1153e+10 | EGP |
+| `EG.TB.EGP.3M.AMT.SUB` | 2002-06-27 to 2026-12-15 | 1,079 | 1.40807e+11 | EGP |
+| `EG.TB.EGP.3M.BIDCOVER` | 2002-06-27 to 2026-12-15 | 1,079 | 1.9789 | ratio |
+| `EG.TB.EGP.3M.YLD.MAX` | 2002-06-27 to 2026-12-15 | 1,079 | 25.189 | percent per annum |
+| `EG.TB.EGP.3M.YLD.MIN` | 2002-06-27 to 2026-12-15 | 1,079 | 24.9 | percent per annum |
+| `EG.TB.EGP.3M.YLD.WAVG` | 2002-06-27 to 2026-12-15 | 1,079 | 25.123 | percent per annum |
 | `EG.TB.EGP.6M.AMT.ACC` | 2002-07-09 to 2026-12-15 | 1,130 | 7.74326e+10 | EGP |
 | `EG.TB.EGP.6M.AMT.SUB` | 2002-07-09 to 2026-12-15 | 1,130 | 1.47222e+11 | EGP |
 | `EG.TB.EGP.6M.BIDCOVER` | 2002-07-09 to 2026-12-15 | 1,130 | 1.9013 | ratio |
 | `EG.TB.EGP.6M.YLD.MAX` | 2002-07-09 to 2026-12-15 | 1,130 | 25.799 | percent per annum |
 | `EG.TB.EGP.6M.YLD.MIN` | 2002-07-09 to 2026-12-15 | 1,130 | 25 | percent per annum |
 | `EG.TB.EGP.6M.YLD.WAVG` | 2002-07-09 to 2026-12-15 | 1,130 | 25.719 | percent per annum |
-| `EG.TB.EGP.9M.AMT.ACC` | 2008-10-14 to 2026-12-08 | 852 | 1.20229e+11 | EGP |
-| `EG.TB.EGP.9M.AMT.SUB` | 2008-10-14 to 2026-12-08 | 852 | 2.53638e+11 | EGP |
-| `EG.TB.EGP.9M.BIDCOVER` | 2008-10-14 to 2026-12-08 | 852 | 2.1096 | ratio |
-| `EG.TB.EGP.9M.YLD.MAX` | 2008-10-14 to 2026-12-08 | 852 | 26.28 | percent per annum |
-| `EG.TB.EGP.9M.YLD.MIN` | 2008-10-14 to 2026-12-08 | 852 | 26.001 | percent per annum |
-| `EG.TB.EGP.9M.YLD.WAVG` | 2008-10-14 to 2026-12-08 | 852 | 26.235 | percent per annum |
+| `EG.TB.EGP.9M.AMT.ACC` | 2008-10-14 to 2026-12-15 | 853 | 7.44182e+10 | EGP |
+| `EG.TB.EGP.9M.AMT.SUB` | 2008-10-14 to 2026-12-15 | 853 | 1.51803e+11 | EGP |
+| `EG.TB.EGP.9M.BIDCOVER` | 2008-10-14 to 2026-12-15 | 853 | 2.0399 | ratio |
+| `EG.TB.EGP.9M.YLD.MAX` | 2008-10-14 to 2026-12-15 | 853 | 26.339 | percent per annum |
+| `EG.TB.EGP.9M.YLD.MIN` | 2008-10-14 to 2026-12-15 | 853 | 26.1 | percent per annum |
+| `EG.TB.EGP.9M.YLD.WAVG` | 2008-10-14 to 2026-12-15 | 853 | 26.285 | percent per annum |
 | `EG.TB.EUR.12M.AMT.ACC` | 2012-08-29 to 2026-11-03 | 26 | 6.218e+08 | EGP |
 | `EG.TB.EUR.12M.AMT.SUB` | 2012-08-29 to 2026-11-03 | 26 | 7.218e+08 | EGP |
 | `EG.TB.EUR.12M.BIDCOVER` | 2012-08-29 to 2026-11-03 | 26 | 1.1608 | ratio |
 | `EG.TB.EUR.12M.YLD.MAX` | 2012-08-29 to 2026-11-03 | 26 | 3.25 | percent per annum |
 | `EG.TB.EUR.12M.YLD.MIN` | 2012-08-29 to 2026-11-03 | 26 | 3.25 | percent per annum |
 | `EG.TB.EUR.12M.YLD.WAVG` | 2012-08-29 to 2026-11-03 | 26 | 3.25 | percent per annum |
-| `EG.TB.SEC.12M.VOL` | 2014-01-06 to 2026-12-09 | 2,413 | 8511.17 | EGP million |
-| `EG.TB.SEC.12M.YLD` | 2014-01-06 to 2026-12-09 | 2,410 | 26.342 | percent per annum |
-| `EG.TB.SEC.1M.VOL` | 2014-01-06 to 2026-12-09 | 2,453 | 20029 | EGP million |
-| `EG.TB.SEC.1M.YLD` | 2014-01-06 to 2026-12-09 | 2,453 | 22.581 | percent per annum |
-| `EG.TB.SEC.2M.VOL` | 2014-01-06 to 2026-12-09 | 2,443 | 10570.1 | EGP million |
-| `EG.TB.SEC.2M.YLD` | 2014-01-06 to 2026-12-09 | 2,443 | 24.138 | percent per annum |
-| `EG.TB.SEC.3M.VOL` | 2014-01-06 to 2026-12-09 | 2,452 | 6022.7 | EGP million |
-| `EG.TB.SEC.3M.YLD` | 2014-01-06 to 2026-12-09 | 2,452 | 24.906 | percent per annum |
-| `EG.TB.SEC.6M.VOL` | 2014-01-06 to 2026-12-09 | 2,451 | 18008 | EGP million |
-| `EG.TB.SEC.6M.YLD` | 2014-01-06 to 2026-12-09 | 2,451 | 25.15 | percent per annum |
-| `EG.TB.SEC.9M.VOL` | 2014-01-06 to 2026-12-09 | 2,389 | 5874 | EGP million |
-| `EG.TB.SEC.9M.YLD` | 2014-01-06 to 2026-12-09 | 2,389 | 25.038 | percent per annum |
+| `EG.TB.SEC.12M.VOL` | 2014-01-06 to 2026-12-10 | 2,414 | 12591.8 | EGP million |
+| `EG.TB.SEC.12M.YLD` | 2014-01-06 to 2026-12-10 | 2,411 | 26.384 | percent per annum |
+| `EG.TB.SEC.1M.VOL` | 2014-01-06 to 2026-12-10 | 2,454 | 25902.5 | EGP million |
+| `EG.TB.SEC.1M.YLD` | 2014-01-06 to 2026-12-10 | 2,454 | 22.544 | percent per annum |
+| `EG.TB.SEC.2M.VOL` | 2014-01-06 to 2026-12-10 | 2,444 | 6290.85 | EGP million |
+| `EG.TB.SEC.2M.YLD` | 2014-01-06 to 2026-12-10 | 2,444 | 24.383 | percent per annum |
+| `EG.TB.SEC.3M.VOL` | 2014-01-06 to 2026-12-10 | 2,453 | 15381.6 | EGP million |
+| `EG.TB.SEC.3M.YLD` | 2014-01-06 to 2026-12-10 | 2,453 | 24.963 | percent per annum |
+| `EG.TB.SEC.6M.VOL` | 2014-01-06 to 2026-12-10 | 2,452 | 9003.65 | EGP million |
+| `EG.TB.SEC.6M.YLD` | 2014-01-06 to 2026-12-10 | 2,452 | 25.362 | percent per annum |
+| `EG.TB.SEC.9M.VOL` | 2014-01-06 to 2026-12-10 | 2,390 | 13136.2 | EGP million |
+| `EG.TB.SEC.9M.YLD` | 2014-01-06 to 2026-12-10 | 2,390 | 25.979 | percent per annum |
 | `EG.TB.USD.12M.AMT.ACC` | 2011-11-30 to 2026-12-01 | 85 | 9.26e+08 | EGP |
 | `EG.TB.USD.12M.AMT.SUB` | 2011-11-30 to 2026-12-01 | 85 | 1.096e+09 | EGP |
 | `EG.TB.USD.12M.BIDCOVER` | 2011-11-30 to 2026-12-01 | 85 | 1.1836 | ratio |
@@ -3800,7 +3800,7 @@ the coverage actually does._
 - `EG.IBK.D.VOL.LT1W` -- 1717 zero values (CBE publishes 0 where no rate was set)
 - `EG.IBK.D.VOL.ON` -- 10 zero values (CBE publishes 0 where no rate was set)
 - `EG.IBK.D.VOL.TOTAL` -- 1 zero values (CBE publishes 0 where no rate was set)
-- `EG.IBK.D.VOL.W1` -- 1696 zero values (CBE publishes 0 where no rate was set)
+- `EG.IBK.D.VOL.W1` -- 1697 zero values (CBE publishes 0 where no rate was set)
 - `EG.SDDS.M0.OTHER_BANKING.CLAIMS` -- no new value in 5614 days (discontinued?)
 - `EG.SDDS.M0.OTHER_BANKING.DEPOSITS_FC` -- no new value in 5614 days (discontinued?)
 - `EG.SDDS.M0.OTHER_BANKING.NET` -- no new value in 5614 days (discontinued?)
