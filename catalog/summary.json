@@ -2893,11 +2893,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1934834.0,
-  "previous": 1882549.0,
+  "last_period": "2026-10-31",
+  "last": 1966799.0,
+  "previous": 1934834.0,
   "highest": {
    "value": 2117393.0,
    "period": "2025-10-31"
@@ -2906,7 +2906,7 @@
    "value": 4539.0,
    "period": "2006-11-30"
   },
-  "median": 167765.0,
+  "median": 168441.0,
   "biggest_move": {
    "period": "2006-12-31",
    "pct_change": 176.69,
@@ -2920,11 +2920,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1856141.0,
-  "previous": 1799823.0,
+  "last_period": "2026-10-31",
+  "last": 1909538.0,
+  "previous": 1856141.0,
   "highest": {
    "value": 1950440.0,
    "period": "2024-05-31"
@@ -2933,7 +2933,7 @@
    "value": 106552.0,
    "period": "2007-03-31"
   },
-  "median": 243047.0,
+  "median": 247905.0,
   "biggest_move": {
    "period": "2013-11-30",
    "pct_change": 29.38,
@@ -2947,20 +2947,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 10000044.0,
-  "previous": 9540818.0,
+  "last_period": "2026-10-31",
+  "last": 10514545.0,
+  "previous": 10000044.0,
   "highest": {
-   "value": 10000044.0,
-   "period": "2026-09-30"
+   "value": 10514545.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 149855.0,
    "period": "2004-08-31"
   },
-  "median": 1401008.5,
+  "median": 1405195.0,
   "biggest_move": {
    "period": "2008-06-30",
    "pct_change": 15.94,
@@ -2974,20 +2974,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 9921351.0,
-  "previous": 9458092.0,
+  "last_period": "2026-10-31",
+  "last": 10457284.0,
+  "previous": 9921351.0,
   "highest": {
-   "value": 9921351.0,
-   "period": "2026-09-30"
+   "value": 10457284.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 267821.0,
    "period": "2007-05-31"
   },
-  "median": 1215926.0,
+  "median": 1218637.0,
   "biggest_move": {
    "period": "2016-03-31",
    "pct_change": 21.06,
@@ -3001,20 +3001,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1729744.0,
-  "previous": 1684976.0,
+  "last_period": "2026-10-31",
+  "last": 1764177.0,
+  "previous": 1729744.0,
   "highest": {
-   "value": 1729744.0,
-   "period": "2026-09-30"
+   "value": 1764177.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 37957.0,
    "period": "2004-08-31"
   },
-  "median": 180796.5,
+  "median": 182064.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 6.99,
@@ -3028,20 +3028,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": -4563138.0,
-  "previous": -4445424.0,
+  "last_period": "2026-10-31",
+  "last": -4792777.0,
+  "previous": -4563138.0,
   "highest": {
    "value": 432267.0,
    "period": "2023-05-31"
   },
   "lowest": {
-   "value": -4563138.0,
-   "period": "2026-09-30"
+   "value": -4792777.0,
+   "period": "2026-10-31"
   },
-  "median": -185489.5,
+  "median": -187074.0,
   "biggest_move": {
    "period": "2022-02-28",
    "pct_change": 223.48,
@@ -3055,20 +3055,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": -4253106.0,
-  "previous": -4250840.0,
+  "last_period": "2026-10-31",
+  "last": -4272623.0,
+  "previous": -4253106.0,
   "highest": {
    "value": -86877.0,
    "period": "2004-08-31"
   },
   "lowest": {
-   "value": -4253106.0,
-   "period": "2026-09-30"
+   "value": -4272623.0,
+   "period": "2026-10-31"
   },
-  "median": -265472.5,
+  "median": -267828.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 23.74,
@@ -3082,20 +3082,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": -310032.0,
-  "previous": -194584.0,
+  "last_period": "2026-10-31",
+  "last": -520154.0,
+  "previous": -310032.0,
   "highest": {
    "value": 1645883.0,
    "period": "2023-05-31"
   },
   "lowest": {
-   "value": -310032.0,
-   "period": "2026-09-30"
+   "value": -520154.0,
+   "period": "2026-10-31"
   },
-  "median": 35255.5,
+  "median": 35024.0,
   "biggest_move": {
    "period": "2016-04-30",
    "pct_change": 14382.69,
@@ -3109,20 +3109,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 3808781.0,
-  "previous": 3736528.0,
+  "last_period": "2026-10-31",
+  "last": 3893756.0,
+  "previous": 3808781.0,
   "highest": {
-   "value": 3808781.0,
-   "period": "2026-09-30"
+   "value": 3893756.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 221295.0,
    "period": "2004-08-31"
   },
-  "median": 449997.0,
+  "median": 450366.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 34.54,
@@ -3136,11 +3136,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 661312.0,
-  "previous": 649904.0,
+  "last_period": "2026-10-31",
+  "last": 649016.0,
+  "previous": 661312.0,
   "highest": {
    "value": 661312.0,
    "period": "2026-09-30"
@@ -3149,7 +3149,7 @@
    "value": 23642.0,
    "period": "2007-03-31"
   },
-  "median": 73734.0,
+  "median": 74926.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 29.46,
@@ -3163,20 +3163,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 5510504.0,
-  "previous": 5277740.0,
+  "last_period": "2026-10-31",
+  "last": 5866335.0,
+  "previous": 5510504.0,
   "highest": {
-   "value": 5510504.0,
-   "period": "2026-09-30"
+   "value": 5866335.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 16728.0,
    "period": "2004-08-31"
   },
-  "median": 100228.0,
+  "median": 113077.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 44.24,
@@ -3190,20 +3190,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 2583760.0,
-  "previous": 2366328.0,
+  "last_period": "2026-10-31",
+  "last": 2672842.0,
+  "previous": 2583760.0,
   "highest": {
-   "value": 2583760.0,
-   "period": "2026-09-30"
+   "value": 2672842.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 25814.0,
    "period": "2006-07-31"
   },
-  "median": 127369.5,
+  "median": 128014.0,
   "biggest_move": {
    "period": "2014-09-30",
    "pct_change": 109.77,
@@ -3217,20 +3217,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 2926744.0,
-  "previous": 2911412.0,
+  "last_period": "2026-10-31",
+  "last": 3193493.0,
+  "previous": 2926744.0,
   "highest": {
-   "value": 3067560.0,
-   "period": "2026-03-31"
+   "value": 3193493.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": -58711.0,
    "period": "2014-10-31"
   },
-  "median": 15175.0,
+  "median": 15300.0,
   "biggest_move": {
    "period": "2008-09-30",
    "pct_change": 4292.0,
@@ -3244,20 +3244,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 19126625.0,
-  "previous": 18523638.0,
+  "last_period": "2026-10-31",
+  "last": 20014987.0,
+  "previous": 19126625.0,
   "highest": {
-   "value": 19126625.0,
-   "period": "2026-09-30"
+   "value": 20014987.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 429582.0,
    "period": "2004-08-31"
   },
-  "median": 2076119.0,
+  "median": 2090743.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 16.17,
@@ -3271,20 +3271,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 913769.0,
-  "previous": 870010.0,
+  "last_period": "2026-10-31",
+  "last": 1006053.0,
+  "previous": 913769.0,
   "highest": {
-   "value": 913769.0,
-   "period": "2026-09-30"
+   "value": 1006053.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 17193.0,
    "period": "2004-08-31"
   },
-  "median": 68950.0,
+  "median": 69126.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 95.02,
@@ -3298,20 +3298,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 259549.0,
-  "previous": 253591.0,
+  "last_period": "2026-10-31",
+  "last": 279290.0,
+  "previous": 259549.0,
   "highest": {
-   "value": 259549.0,
-   "period": "2026-09-30"
+   "value": 279290.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 6658.0,
    "period": "2005-09-30"
   },
-  "median": 24840.0,
+  "median": 24853.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 106.36,
@@ -3325,11 +3325,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 75.0,
-  "previous": 125.0,
+  "last_period": "2026-10-31",
+  "last": 129.0,
+  "previous": 75.0,
   "highest": {
    "value": 504.0,
    "period": "2006-07-31"
@@ -3338,7 +3338,7 @@
    "value": 5.0,
    "period": "2020-05-31"
   },
-  "median": 115.0,
+  "median": 115.5,
   "biggest_move": {
    "period": "2026-03-31",
    "pct_change": 570.0,
@@ -3352,20 +3352,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 602693.0,
-  "previous": 573343.0,
+  "last_period": "2026-10-31",
+  "last": 669954.0,
+  "previous": 602693.0,
   "highest": {
-   "value": 608661.0,
-   "period": "2026-03-31"
+   "value": 669954.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 9555.0,
    "period": "2004-08-31"
   },
-  "median": 42135.0,
+  "median": 42201.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 89.58,
@@ -3379,20 +3379,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 51602.0,
-  "previous": 43201.0,
+  "last_period": "2026-10-31",
+  "last": 56938.0,
+  "previous": 51602.0,
   "highest": {
-   "value": 51602.0,
-   "period": "2026-09-30"
+   "value": 56938.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 853.0,
    "period": "2004-08-31"
   },
-  "median": 2724.0,
+  "median": 2728.5,
   "biggest_move": {
    "period": "2024-02-29",
    "pct_change": 115.43,
@@ -3406,20 +3406,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 2607550.0,
-  "previous": 2570695.0,
+  "last_period": "2026-10-31",
+  "last": 2832064.0,
+  "previous": 2607550.0,
   "highest": {
-   "value": 2642791.0,
-   "period": "2026-03-31"
+   "value": 2832064.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 103039.0,
    "period": "2005-06-30"
   },
-  "median": 203419.6542,
+  "median": 204634.3271,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 101.03,
@@ -3433,20 +3433,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1826573.0,
-  "previous": 1783269.0,
+  "last_period": "2026-10-31",
+  "last": 1982685.0,
+  "previous": 1826573.0,
   "highest": {
-   "value": 1866905.0,
-   "period": "2026-03-31"
+   "value": 1982685.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 77811.0,
    "period": "2005-12-31"
   },
-  "median": 147563.0,
+  "median": 147606.5,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 101.14,
@@ -3460,20 +3460,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 599153.0,
-  "previous": 596885.0,
+  "last_period": "2026-10-31",
+  "last": 656374.0,
+  "previous": 599153.0,
   "highest": {
-   "value": 601659.0,
-   "period": "2026-03-31"
+   "value": 656374.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 21103.0,
    "period": "2005-06-30"
   },
-  "median": 44780.0,
+  "median": 45320.5,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 102.57,
@@ -3487,20 +3487,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 181824.0,
-  "previous": 190541.0,
+  "last_period": "2026-10-31",
+  "last": 193005.0,
+  "previous": 181824.0,
   "highest": {
-   "value": 190541.0,
-   "period": "2026-08-31"
+   "value": 193005.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 2636.0,
    "period": "2004-09-30"
   },
-  "median": 12926.0,
+  "median": 12927.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 94.41,
@@ -3514,20 +3514,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 265,
+  "n": 266,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 3521319.0,
-  "previous": 3440705.0,
+  "last_period": "2026-10-31",
+  "last": 3838117.0,
+  "previous": 3521319.0,
   "highest": {
-   "value": 3554958.0,
-   "period": "2026-03-31"
+   "value": 3838117.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 121179.0,
    "period": "2005-06-30"
   },
-  "median": 274500.0,
+  "median": 274825.5,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 99.65,
@@ -3541,11 +3541,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 3000020.0,
-  "previous": 2915224.0,
+  "last_period": "2026-10-31",
+  "last": 2956943.0,
+  "previous": 3000020.0,
   "highest": {
    "value": 3000020.0,
    "period": "2026-09-30"
@@ -3554,7 +3554,7 @@
    "value": 22578.0,
    "period": "2004-08-31"
   },
-  "median": 208167.0,
+  "median": 209968.0,
   "biggest_move": {
    "period": "2013-03-31",
    "pct_change": 16.61,
@@ -3568,11 +3568,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1320746.0,
-  "previous": 1282211.0,
+  "last_period": "2026-10-31",
+  "last": 1313743.0,
+  "previous": 1320746.0,
   "highest": {
    "value": 1320746.0,
    "period": "2026-09-30"
@@ -3581,7 +3581,7 @@
    "value": 11019.0,
    "period": "2004-08-31"
   },
-  "median": 69212.0,
+  "median": 69553.0,
   "biggest_move": {
    "period": "2023-03-31",
    "pct_change": 22.19,
@@ -3595,11 +3595,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 843.0,
-  "previous": 1171.0,
+  "last_period": "2026-10-31",
+  "last": 1115.0,
+  "previous": 843.0,
   "highest": {
    "value": 2107.0,
    "period": "2014-07-31"
@@ -3608,7 +3608,7 @@
    "value": 58.0,
    "period": "2019-10-31"
   },
-  "median": 576.0,
+  "median": 582.0,
   "biggest_move": {
    "period": "2019-04-30",
    "pct_change": 653.09,
@@ -3622,11 +3622,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1556642.0,
-  "previous": 1516370.0,
+  "last_period": "2026-10-31",
+  "last": 1521463.0,
+  "previous": 1556642.0,
   "highest": {
    "value": 1556642.0,
    "period": "2026-09-30"
@@ -3635,7 +3635,7 @@
    "value": 9806.0,
    "period": "2004-09-30"
   },
-  "median": 122507.0,
+  "median": 123079.0,
   "biggest_move": {
    "period": "2005-08-31",
    "pct_change": 32.35,
@@ -3649,11 +3649,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 123475.0,
-  "previous": 117814.0,
+  "last_period": "2026-10-31",
+  "last": 122852.0,
+  "previous": 123475.0,
   "highest": {
    "value": 123475.0,
    "period": "2026-09-30"
@@ -3662,7 +3662,7 @@
    "value": 2137.0,
    "period": "2004-09-30"
   },
-  "median": 15934.0,
+  "median": 15996.0,
   "biggest_move": {
    "period": "2007-06-30",
    "pct_change": 42.0,
@@ -3676,20 +3676,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 7841841.0,
-  "previous": 7690684.0,
+  "last_period": "2026-10-31",
+  "last": 7929998.0,
+  "previous": 7841841.0,
   "highest": {
-   "value": 7841841.0,
-   "period": "2026-09-30"
+   "value": 7929998.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 238902.0,
    "period": "2004-08-31"
   },
-  "median": 1046828.0,
+  "median": 1054520.0,
   "biggest_move": {
    "period": "2007-05-31",
    "pct_change": 6.19,
@@ -3703,20 +3703,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 7298385.0,
-  "previous": 7194786.0,
+  "last_period": "2026-10-31",
+  "last": 7388506.0,
+  "previous": 7298385.0,
   "highest": {
-   "value": 7298385.0,
-   "period": "2026-09-30"
+   "value": 7388506.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 199165.0,
    "period": "2004-08-31"
   },
-  "median": 906922.0,
+  "median": 911662.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 6.71,
@@ -3730,20 +3730,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 454773.0,
-  "previous": 414162.0,
+  "last_period": "2026-10-31",
+  "last": 454968.0,
+  "previous": 454773.0,
   "highest": {
-   "value": 454773.0,
-   "period": "2026-09-30"
+   "value": 454968.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 25445.0,
    "period": "2006-05-31"
   },
-  "median": 118693.5,
+  "median": 122070.0,
   "biggest_move": {
    "period": "2007-05-31",
    "pct_change": 36.89,
@@ -3757,11 +3757,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 88683.0,
-  "previous": 81736.0,
+  "last_period": "2026-10-31",
+  "last": 86524.0,
+  "previous": 88683.0,
   "highest": {
    "value": 111774.0,
    "period": "2024-05-31"
@@ -3770,7 +3770,7 @@
    "value": 12483.0,
    "period": "2004-11-30"
   },
-  "median": 23891.5,
+  "median": 23896.0,
   "biggest_move": {
    "period": "2024-03-31",
    "pct_change": 34.59,
@@ -3784,20 +3784,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 10841861.0,
-  "previous": 10605908.0,
+  "last_period": "2026-10-31",
+  "last": 10886941.0,
+  "previous": 10841861.0,
   "highest": {
-   "value": 10841861.0,
-   "period": "2026-09-30"
+   "value": 10886941.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 261480.0,
    "period": "2004-08-31"
   },
-  "median": 1254684.0,
+  "median": 1264488.0,
   "biggest_move": {
    "period": "2007-05-31",
    "pct_change": 5.23,
@@ -4386,20 +4386,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 14563487.0,
-  "previous": 14078214.0,
+  "last_period": "2026-10-31",
+  "last": 15222210.0,
+  "previous": 14563487.0,
   "highest": {
-   "value": 14563487.0,
-   "period": "2026-09-30"
+   "value": 15222210.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 394628.0,
    "period": "2004-08-31"
   },
-  "median": 1814470.5,
+  "median": 1839803.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 20.36,
@@ -4413,20 +4413,20 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 19126625.0,
-  "previous": 18523638.0,
+  "last_period": "2026-10-31",
+  "last": 20014987.0,
+  "previous": 19126625.0,
   "highest": {
-   "value": 19126625.0,
-   "period": "2026-09-30"
+   "value": 20014987.0,
+   "period": "2026-10-31"
   },
   "lowest": {
    "value": 429582.0,
    "period": "2004-08-31"
   },
-  "median": 2076119.0,
+  "median": 2090743.0,
   "biggest_move": {
    "period": "2016-11-30",
    "pct_change": 16.17,
@@ -4440,11 +4440,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 4606061.0,
-  "previous": 4534129.0,
+  "last_period": "2026-10-31",
+  "last": 4566401.0,
+  "previous": 4606061.0,
   "highest": {
    "value": 4606061.0,
    "period": "2026-09-30"
@@ -4453,7 +4453,7 @@
    "value": 80291.0,
    "period": "2004-08-31"
   },
-  "median": 510951.5,
+  "median": 515069.0,
   "biggest_move": {
    "period": "2023-03-31",
    "pct_change": 8.83,
@@ -4467,11 +4467,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1606041.0,
-  "previous": 1618905.0,
+  "last_period": "2026-10-31",
+  "last": 1609458.0,
+  "previous": 1606041.0,
   "highest": {
    "value": 1737564.0,
    "period": "2026-05-31"
@@ -4480,7 +4480,7 @@
    "value": 57666.0,
    "period": "2004-09-30"
   },
-  "median": 304420.0,
+  "median": 305061.0,
   "biggest_move": {
    "period": "2011-02-28",
    "pct_change": 10.94,
@@ -4494,11 +4494,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 3000020.0,
-  "previous": 2915224.0,
+  "last_period": "2026-10-31",
+  "last": 2956943.0,
+  "previous": 3000020.0,
   "highest": {
    "value": 3000020.0,
    "period": "2026-09-30"
@@ -4507,7 +4507,7 @@
    "value": 22578.0,
    "period": "2004-08-31"
   },
-  "median": 208167.0,
+  "median": 209968.0,
   "biggest_move": {
    "period": "2013-03-31",
    "pct_change": 16.61,
@@ -4521,335 +4521,11 @@
   "family": "banking_surveys",
   "freq": "M",
   "unit": "EGP million",
-  "n": 266,
+  "n": 267,
   "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 1405734.0,
-  "previous": 1587304.0,
-  "highest": {
-   "value": 1587304.0,
-   "period": "2026-08-31"
-  },
-  "lowest": {
-   "value": -896121.0,
-   "period": "2024-01-31"
-  },
-  "median": 173529.0,
-  "biggest_move": {
-   "period": "2017-05-31",
-   "pct_change": 1007.26,
-   "change": 77035.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.M2.OTHER_ITEMS",
-  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Counterpart assets - Other items (net)",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 266,
-  "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": -4563138.0,
-  "previous": -4445424.0,
-  "highest": {
-   "value": 432267.0,
-   "period": "2023-05-31"
-  },
-  "lowest": {
-   "value": -4563138.0,
-   "period": "2026-09-30"
-  },
-  "median": -185489.5,
-  "biggest_move": {
-   "period": "2022-02-28",
-   "pct_change": 223.48,
-   "change": 62246.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.M2.QUASI",
-  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Quasi-money",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 266,
-  "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 11363160.0,
-  "previous": 11131389.0,
-  "highest": {
-   "value": 11363160.0,
-   "period": "2026-09-30"
-  },
-  "lowest": {
-   "value": 366880.0,
-   "period": "2004-08-31"
-  },
-  "median": 1320651.88075,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 24.91,
-   "change": 394829.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.M2.QUASI.DEPOSITS_FC",
-  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Quasi-money - Demand, time and saving deposits in foreign currencies",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 266,
-  "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 3521319.0,
-  "previous": 3440705.0,
-  "highest": {
-   "value": 3554958.0,
-   "period": "2026-03-31"
-  },
-  "lowest": {
-   "value": 121179.0,
-   "period": "2005-06-30"
-  },
-  "median": 273824.0,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 99.65,
-   "change": 325739.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.M2.QUASI.TIME_SAVING_LC",
-  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Quasi-money - Time and saving deposits in local currency",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 266,
-  "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 7841841.0,
-  "previous": 7690684.0,
-  "highest": {
-   "value": 7841841.0,
-   "period": "2026-09-30"
-  },
-  "lowest": {
-   "value": 238902.0,
-   "period": "2004-08-31"
-  },
-  "median": 1046828.0,
-  "biggest_move": {
-   "period": "2007-05-31",
-   "pct_change": 6.19,
-   "change": 21434.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.M2.TOTAL",
-  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Domestic liquidity (M2)",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 266,
-  "first_period": "2004-08-31",
-  "last_period": "2026-09-30",
-  "last": 15969221.0,
-  "previous": 15665518.0,
-  "highest": {
-   "value": 15969221.0,
-   "period": "2026-09-30"
-  },
-  "lowest": {
-   "value": 447171.0,
-   "period": "2004-08-31"
-  },
-  "median": 1834711.68555,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 18.33,
-   "change": 402975.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.ASSETS",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign assets",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 5097095.0,
-  "previous": 5283933.0,
-  "highest": {
-   "value": 5283933.0,
-   "period": "2026-08-31"
-  },
-  "lowest": {
-   "value": 151064.0,
-   "period": "2004-09-30"
-  },
-  "median": 324950.0,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 129.32,
-   "change": 313868.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.ASSETS.BANKS",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign assets - Banks",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 2196132.0,
-  "previous": 2437350.0,
-  "highest": {
-   "value": 2437350.0,
-   "period": "2026-08-31"
-  },
-  "lowest": {
-   "value": 62807.0,
-   "period": "2005-01-31"
-  },
-  "median": 147783.0,
-  "biggest_move": {
-   "period": "2024-03-31",
-   "pct_change": 123.18,
-   "change": 634907.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.ASSETS.CBE",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign assets - Central Bank of Egypt",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 2900963.0,
-  "previous": 2846583.0,
-  "highest": {
-   "value": 2900963.0,
-   "period": "2026-09-30"
-  },
-  "lowest": {
-   "value": 85199.0,
-   "period": "2013-01-31"
-  },
-  "median": 188132.0,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 133.72,
-   "change": 218393.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.LIABILITIES",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign liabilities",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 3691361.0,
-  "previous": 3696629.0,
-  "highest": {
-   "value": 3820067.0,
-   "period": "2026-04-30"
-  },
-  "lowest": {
-   "value": 25294.0,
-   "period": "2008-07-31"
-  },
-  "median": 194055.0,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 105.12,
-   "change": 383317.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.LIABILITIES.BANKS",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign liabilities - Banks",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 1770468.0,
-  "previous": 1804309.0,
-  "highest": {
-   "value": 1875591.0,
-   "period": "2026-05-31"
-  },
-  "lowest": {
-   "value": 15823.0,
-   "period": "2006-09-30"
-  },
-  "median": 66769.0,
-  "biggest_move": {
-   "period": "2016-11-30",
-   "pct_change": 100.14,
-   "change": 142049.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.LIABILITIES.CBE",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign liabilities - Central Bank of Egypt",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 1920893.0,
-  "previous": 1892320.0,
-  "highest": {
-   "value": 1948242.0,
-   "period": "2026-04-30"
-  },
-  "lowest": {
-   "value": 1265.0,
-   "period": "2009-07-31"
-  },
-  "median": 127286.0,
-  "biggest_move": {
-   "period": "2009-08-31",
-   "pct_change": 560.71,
-   "change": 7093.0
-  },
-  "flags": []
- },
- {
-  "series_id": "EG.SDDS.NFA.TOTAL",
-  "title_en": "Foreign Assets and Liabilities (SDDS) - Net foreign assets",
-  "family": "banking_surveys",
-  "freq": "M",
-  "unit": "EGP million",
-  "n": 265,
-  "first_period": "2004-09-30",
-  "last_period": "2026-09-30",
-  "last": 1405734.0,
-  "previous": 1587304.0,
+  "last_period": "2026-10-31",
+  "last": 1112306.0,
+  "previous": 1405734.0,
   "highest": {
    "value": 1587304.0,
    "period": "2026-08-31"
@@ -4867,16 +4543,340 @@
   "flags": []
  },
  {
+  "series_id": "EG.SDDS.M2.OTHER_ITEMS",
+  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Counterpart assets - Other items (net)",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 267,
+  "first_period": "2004-08-31",
+  "last_period": "2026-10-31",
+  "last": -4792777.0,
+  "previous": -4563138.0,
+  "highest": {
+   "value": 432267.0,
+   "period": "2023-05-31"
+  },
+  "lowest": {
+   "value": -4792777.0,
+   "period": "2026-10-31"
+  },
+  "median": -187074.0,
+  "biggest_move": {
+   "period": "2022-02-28",
+   "pct_change": 223.48,
+   "change": 62246.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.M2.QUASI",
+  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Quasi-money",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 267,
+  "first_period": "2004-08-31",
+  "last_period": "2026-10-31",
+  "last": 11768115.0,
+  "previous": 11363160.0,
+  "highest": {
+   "value": 11768115.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 366880.0,
+   "period": "2004-08-31"
+  },
+  "median": 1329019.7615,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 24.91,
+   "change": 394829.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.M2.QUASI.DEPOSITS_FC",
+  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Quasi-money - Demand, time and saving deposits in foreign currencies",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 267,
+  "first_period": "2004-08-31",
+  "last_period": "2026-10-31",
+  "last": 3838117.0,
+  "previous": 3521319.0,
+  "highest": {
+   "value": 3838117.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 121179.0,
+   "period": "2005-06-30"
+  },
+  "median": 274500.0,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 99.65,
+   "change": 325739.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.M2.QUASI.TIME_SAVING_LC",
+  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Quasi-money - Time and saving deposits in local currency",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 267,
+  "first_period": "2004-08-31",
+  "last_period": "2026-10-31",
+  "last": 7929998.0,
+  "previous": 7841841.0,
+  "highest": {
+   "value": 7929998.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 238902.0,
+   "period": "2004-08-31"
+  },
+  "median": 1054520.0,
+  "biggest_move": {
+   "period": "2007-05-31",
+   "pct_change": 6.19,
+   "change": 21434.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.M2.TOTAL",
+  "title_en": "Domestic Liquidity and Counterpart Assets (SDDS) - Domestic liquidity (M2)",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 267,
+  "first_period": "2004-08-31",
+  "last_period": "2026-10-31",
+  "last": 16334516.0,
+  "previous": 15969221.0,
+  "highest": {
+   "value": 16334516.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 447171.0,
+   "period": "2004-08-31"
+  },
+  "median": 1850305.3711,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 18.33,
+   "change": 402975.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.ASSETS",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign assets",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 5081888.0,
+  "previous": 5097095.0,
+  "highest": {
+   "value": 5283933.0,
+   "period": "2026-08-31"
+  },
+  "lowest": {
+   "value": 151064.0,
+   "period": "2004-09-30"
+  },
+  "median": 325033.0,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 129.32,
+   "change": 313868.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.ASSETS.BANKS",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign assets - Banks",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 1962370.0,
+  "previous": 2196132.0,
+  "highest": {
+   "value": 2437350.0,
+   "period": "2026-08-31"
+  },
+  "lowest": {
+   "value": 62807.0,
+   "period": "2005-01-31"
+  },
+  "median": 147943.5,
+  "biggest_move": {
+   "period": "2024-03-31",
+   "pct_change": 123.18,
+   "change": 634907.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.ASSETS.CBE",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign assets - Central Bank of Egypt",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 3119518.0,
+  "previous": 2900963.0,
+  "highest": {
+   "value": 3119518.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 85199.0,
+   "period": "2013-01-31"
+  },
+  "median": 188392.0,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 133.72,
+   "change": 218393.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.LIABILITIES",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign liabilities",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 3969582.0,
+  "previous": 3691361.0,
+  "highest": {
+   "value": 3969582.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 25294.0,
+   "period": "2008-07-31"
+  },
+  "median": 197513.5,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 105.12,
+   "change": 383317.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.LIABILITIES.BANKS",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign liabilities - Banks",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 1921494.0,
+  "previous": 1770468.0,
+  "highest": {
+   "value": 1921494.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 15823.0,
+   "period": "2006-09-30"
+  },
+  "median": 68727.0,
+  "biggest_move": {
+   "period": "2016-11-30",
+   "pct_change": 100.14,
+   "change": 142049.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.LIABILITIES.CBE",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Foreign liabilities - Central Bank of Egypt",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 2048088.0,
+  "previous": 1920893.0,
+  "highest": {
+   "value": 2048088.0,
+   "period": "2026-10-31"
+  },
+  "lowest": {
+   "value": 1265.0,
+   "period": "2009-07-31"
+  },
+  "median": 128786.5,
+  "biggest_move": {
+   "period": "2009-08-31",
+   "pct_change": 560.71,
+   "change": 7093.0
+  },
+  "flags": []
+ },
+ {
+  "series_id": "EG.SDDS.NFA.TOTAL",
+  "title_en": "Foreign Assets and Liabilities (SDDS) - Net foreign assets",
+  "family": "banking_surveys",
+  "freq": "M",
+  "unit": "EGP million",
+  "n": 266,
+  "first_period": "2004-09-30",
+  "last_period": "2026-10-31",
+  "last": 1112306.0,
+  "previous": 1405734.0,
+  "highest": {
+   "value": 1587304.0,
+   "period": "2026-08-31"
+  },
+  "lowest": {
+   "value": -896121.0,
+   "period": "2024-01-31"
+  },
+  "median": 176402.40715,
+  "biggest_move": {
+   "period": "2017-05-31",
+   "pct_change": 1007.26,
+   "change": 77035.0
+  },
+  "flags": []
+ },
+ {
   "series_id": "EG.SDDS.RES.FOREIGN_CURRENCIES",
   "title_en": "International Reserves (SDDS) - Foreign currencies",
   "family": "external",
   "freq": "M",
   "unit": "USD million",
-  "n": 264,
+  "n": 265,
   "first_period": "2004-11-30",
-  "last_period": "2026-10-31",
-  "last": 40060.0,
-  "previous": 39292.0,
+  "last_period": "2026-11-30",
+  "last": 41823.0,
+  "previous": 40060.0,
   "highest": {
    "value": 41930.0,
    "period": "2019-11-30"
@@ -4885,7 +4885,7 @@
    "value": 8832.0,
    "period": "2013-03-31"
   },
-  "median": 28441.5,
+  "median": 28549.0,
   "biggest_move": {
    "period": "2015-04-30",
    "pct_change": 44.71,
@@ -4899,11 +4899,11 @@
   "family": "external",
   "freq": "M",
   "unit": "USD million",
-  "n": 264,
+  "n": 265,
   "first_period": "2004-11-30",
-  "last_period": "2026-10-31",
-  "last": 16843.0,
-  "previous": 17456.0,
+  "last_period": "2026-11-30",
+  "last": 15282.0,
+  "previous": 16843.0,
   "highest": {
    "value": 21502.0,
    "period": "2026-02-28"
@@ -4912,7 +4912,7 @@
    "value": 717.0,
    "period": "2004-11-30"
   },
-  "median": 2679.0,
+  "median": 2680.0,
   "biggest_move": {
    "period": "2022-02-28",
    "pct_change": 64.3,
@@ -4926,20 +4926,20 @@
   "family": "external",
   "freq": "M",
   "unit": "USD million",
-  "n": 273,
+  "n": 274,
   "first_period": "2004-02-29",
-  "last_period": "2026-10-31",
-  "last": 57502.0,
-  "previous": 57350.0,
+  "last_period": "2026-11-30",
+  "last": 57572.0,
+  "previous": 57502.0,
   "highest": {
-   "value": 57502.0,
-   "period": "2026-10-31"
+   "value": 57572.0,
+   "period": "2026-11-30"
   },
   "lowest": {
    "value": 13448.0,
    "period": "2013-03-31"
   },
-  "median": 33385.0,
+  "median": 33400.5,
   "biggest_move": {
    "period": "2015-04-30",
    "pct_change": 34.17,
@@ -4953,9 +4953,9 @@
   "family": "external",
   "freq": "M",
   "unit": "USD million",
-  "n": 264,
+  "n": 265,
   "first_period": "2004-11-30",
-  "last_period": "2026-10-31",
+  "last_period": "2026-11-30",
   "last": 0.0,
   "previous": 0.0,
   "highest": {
@@ -4973,7 +4973,7 @@
    "change": -2.0
   },
   "flags": [
-   "77 zero values (CBE publishes 0 where no rate was set)"
+   "78 zero values (CBE publishes 0 where no rate was set)"
   ]
  },
  {
@@ -4982,20 +4982,20 @@
   "family": "external",
   "freq": "M",
   "unit": "USD million",
-  "n": 273,
+  "n": 274,
   "first_period": "2004-02-29",
-  "last_period": "2026-10-31",
-  "last": 57500.0,
-  "previous": 57348.0,
+  "last_period": "2026-11-30",
+  "last": 57570.0,
+  "previous": 57500.0,
   "highest": {
-   "value": 57500.0,
-   "period": "2026-10-31"
+   "value": 57570.0,
+   "period": "2026-11-30"
   },
   "lowest": {
    "value": 13424.0,
    "period": "2013-03-31"
   },
-  "median": 33380.0,
+  "median": 33395.5,
   "biggest_move": {
    "period": "2015-04-30",
    "pct_change": 34.23,
@@ -5009,11 +5009,11 @@
   "family": "external",
   "freq": "M",
   "unit": "USD million",
-  "n": 264,
+  "n": 265,
   "first_period": "2004-11-30",
-  "last_period": "2026-10-31",
-  "last": 599.0,
-  "previous": 602.0,
+  "last_period": "2026-11-30",
+  "last": 467.0,
+  "previous": 599.0,
   "highest": {
    "value": 2847.0,
    "period": "2021-08-31"

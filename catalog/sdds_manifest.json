@@ -13,48 +13,48 @@
    "url": "/-/media/project/cbe/listing/sdds/sdds-files/balance-of-payments-q2-2026.xls"
   },
   {
-   "bytes": 79557,
-   "changed_on": "2026-11-08",
+   "bytes": 79673,
+   "changed_on": "2026-12-13",
    "key": "deposits-in-foreign-currencies",
-   "last_modified": "Thu, 05 Nov 2026 11:13:34 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:38 GMT",
    "local": "data/raw/sdds/deposits-in-foreign-currencies.xlsx",
    "section": "Domestic Liquidity (M2) & Reserve Money (MO)",
-   "sha256": "83042be9fd7b6bbeecaf8ee096042e5197f491f4b2d324f6798ca925990756f4",
+   "sha256": "a8a19889ae7d2817d1ea335234765c5572b020093c98fa6a11f69b65c8487cea",
    "title": "Deposits in Foreign Currencies",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/deposit-in-foreign-currencies-sept-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/deposit-in-foreign-currencies-october-2026.xlsx"
   },
   {
-   "bytes": 79796,
-   "changed_on": "2026-11-08",
+   "bytes": 79894,
+   "changed_on": "2026-12-13",
    "key": "deposits-in-local-currency",
-   "last_modified": "Thu, 05 Nov 2026 11:13:33 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:37 GMT",
    "local": "data/raw/sdds/deposits-in-local-currency.xlsx",
    "section": "Domestic Liquidity (M2) & Reserve Money (MO)",
-   "sha256": "6d7d3f6e5295f6825123a1d80eb4aea1d2dbae50f31e6cbcea54a81910f1581b",
+   "sha256": "ff27965e7196666331e3fe09850085adc51d329a5bf68060b3f6ef380b39e9b1",
    "title": "Deposits in Local Currency",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/deposits-in-local-currency-sept-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/deposits-in-local-currency-october-2026.xlsx"
   },
   {
-   "bytes": 101560,
-   "changed_on": "2026-11-08",
+   "bytes": 101696,
+   "changed_on": "2026-12-13",
    "key": "domestic-credit-and-other-items-net",
-   "last_modified": "Thu, 05 Nov 2026 11:13:34 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:38 GMT",
    "local": "data/raw/sdds/domestic-credit-and-other-items-net.xlsx",
    "section": "Domestic Liquidity (M2) & Reserve Money (MO)",
-   "sha256": "f9ec71eb21207074faefb67fe6e3468f11e56db6a92a94fa0b887fae8a7c1f29",
+   "sha256": "e23b5df27e0827236311a9018488b92b536353e6cb7088d9de0f229e315ae1ac",
    "title": "Domestic Credit and Other Items (Net)",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/domestic-credit-and-other-items-net-sept-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/domestic-credit-and-other-items-net-october-2026.xlsx"
   },
   {
-   "bytes": 85657,
-   "changed_on": "2026-11-08",
+   "bytes": 85734,
+   "changed_on": "2026-12-13",
    "key": "domestic-liquidity-m2",
-   "last_modified": "Thu, 05 Nov 2026 11:13:33 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:36 GMT",
    "local": "data/raw/sdds/domestic-liquidity-m2.xlsx",
    "section": "Domestic Liquidity (M2) & Reserve Money (MO)",
-   "sha256": "7155615a74e913ffff9d2e495a29007611aed095d9e4861bd82bbd3b4f36df09",
+   "sha256": "260ec16cbbe7d065b461bb8f50c39ba67a7c3f78180457725705b6d5b609237b",
    "title": "Domestic Liquidity (M2)",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/domestic-liquidity(m2)-sept-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/domestic-liquidity(m2)-october-2026.xlsx"
   },
   {
    "bytes": 53792,
@@ -79,26 +79,26 @@
    "url": "/-/media/project/cbe/listing/sdds/sdds-files/external-debt-june-2026.xlsx"
   },
   {
-   "bytes": 78306,
-   "changed_on": "2026-11-08",
+   "bytes": 78402,
+   "changed_on": "2026-12-13",
    "key": "foreign-assets-and-liabilities",
-   "last_modified": "Thu, 05 Nov 2026 11:13:35 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:39 GMT",
    "local": "data/raw/sdds/foreign-assets-and-liabilities.xlsx",
    "section": "Domestic Liquidity (M2) & Reserve Money (MO)",
-   "sha256": "764deeb1d51a1c518b623f150e82066a5893d6168c15ff970956959bedb8f728",
+   "sha256": "f51c94979504ea0217b9ab7aee0f0cd8b6880be77d382f3cf61f47064217e468",
    "title": "Foreign Assets and Liabilities",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/foreign-assets-and-liabilities-sept-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/foreign-assets-and-liabilities-october-2026.xlsx"
   },
   {
-   "bytes": 111882,
-   "changed_on": "2026-11-08",
+   "bytes": 110427,
+   "changed_on": "2026-12-13",
    "key": "i-official-reserve-assets-and-other-foreign-currency-assets",
-   "last_modified": "Thu, 05 Nov 2026 09:54:07 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:34 GMT",
    "local": "data/raw/sdds/i-official-reserve-assets-and-other-foreign-currency-assets.xlsx",
    "section": "International Reserves",
-   "sha256": "5269c3dad349ad227f51f074e6c4821f4a1e4f5bfea3c8bb9c2783910ee10211",
+   "sha256": "15f95e4baa03b148936f84a77d53bae4736ebec49e1ed427dc5946c5351e2daf",
    "title": "I. Official Reserve Assets and Other Foreign Currency Assets",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/i_officialreserveassets-oct-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/i_officialreserveassets-november-2026.xlsx"
   },
   {
    "bytes": 140898,
@@ -123,37 +123,37 @@
    "url": "/-/media/project/cbe/listing/sdds/sdds-files/iii_contingent_short_term_net_drains_on_foreign_currency_assets_sdds-august-2026.xlsx"
   },
   {
-   "bytes": 53959,
-   "changed_on": "2026-11-08",
+   "bytes": 53542,
+   "changed_on": "2026-12-13",
    "key": "international-reserves",
-   "last_modified": "Thu, 05 Nov 2026 09:53:27 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:41:00 GMT",
    "local": "data/raw/sdds/international-reserves.xlsx",
    "section": "International Reserves",
-   "sha256": "656132334a442ece419745514640a82a60fd72bbb2e332233c36c35487294439",
+   "sha256": "3d6965c90e186371adbcdcea65048ff7afa5cfee696b4f49cfd3af85fa9a180d",
    "title": "International Reserves",
-   "url": "/-/media/project/cbe/listing/sdds/nir/group-one/files-to-process/internationalreserves-oct-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/nir/group-one/files-to-process/internationalreserves-november-2026.xlsx"
   },
   {
-   "bytes": 101353,
-   "changed_on": "2026-11-08",
+   "bytes": 100101,
+   "changed_on": "2026-12-13",
    "key": "iv-memo-items",
-   "last_modified": "Thu, 05 Nov 2026 09:54:07 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:35 GMT",
    "local": "data/raw/sdds/iv-memo-items.xlsx",
    "section": "International Reserves",
-   "sha256": "d25dd0c5b8d07156fc4cec88a5d50e9857c3c1d1617e66ea3d61b8f2218ae09a",
+   "sha256": "96b8532581ec3d9709d75e002888bf653c381bc164d78dc8d2af311089cccad3",
    "title": "Iv Memo Items",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/iv_memo_items_sdds-oct-2026.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/iv_memo_items_sdds-november-2026.xlsx"
   },
   {
-   "bytes": 124944,
-   "changed_on": "2026-11-22",
+   "bytes": 124996,
+   "changed_on": "2026-12-13",
    "key": "reserve-money-m0",
-   "last_modified": "Sun, 22 Nov 2026 10:25:11 GMT",
+   "last_modified": "Tue, 08 Dec 2026 09:42:35 GMT",
    "local": "data/raw/sdds/reserve-money-m0.xlsx",
    "section": "Domestic Liquidity (M2) & Reserve Money (MO)",
-   "sha256": "ae704302e06d2e8dd520e2d4080b0f4ac031b0b3b602693bc05125a66980c4cd",
+   "sha256": "b23ec79b75569312d1d5abbb442ac2059120aa35fcb54d11a38b0c10459e9f93",
    "title": "Reserve Money (M0)",
-   "url": "/-/media/project/cbe/listing/sdds/sdds-files/reserve-money-(m0)-october-2026-preliminary.xlsx"
+   "url": "/-/media/project/cbe/listing/sdds/sdds-files/reserve-money-(m0)-october-2026.xlsx"
   },
   {
    "bytes": 151800,

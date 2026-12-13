@@ -1,15 +1,72 @@
 {
  "by_source": {
-  "News": 814,
+  "News": 818,
   "circulars": 408,
   "publications": 1416
  },
- "count": 2638,
+ "count": 2642,
  "date_range": [
   "2002-04-01",
-  "2026-12-03"
+  "2026-12-10"
  ],
  "documents": [
+  {
+   "bytes": null,
+   "categories": [
+    "CPI Press Release",
+    "Monetary Policy"
+   ],
+   "date": "2026-12-10",
+   "id": "f287a092a5f195be",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "CPI Press Release November 2026",
+   "url": "/en/news-publications/news/2026/12/10/13/38/cpi-press-release-november-2026"
+  },
+  {
+   "bytes": null,
+   "categories": [
+    "International Reserves"
+   ],
+   "date": "2026-12-08",
+   "id": "2de0a318fbd765e9",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "Net International Reserves reached US$ 57,569.7 mn at the end of November 2026",
+   "url": "/en/news-publications/news/2026/12/08/09/27/net-international-reserves-at-the-end-of-november-2026"
+  },
+  {
+   "bytes": null,
+   "categories": [
+    "Press Release"
+   ],
+   "date": "2026-12-07",
+   "id": "06adee0a804bf442",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "Central Bank of Egypt Conducts the Annual Drill for Business Continuity Plans and Business Continuity Management System (BCMS) from Alternative Sites",
+   "url": "/en/news-publications/news/2026/12/07/10/30/central-bank-of-egypt-conducts-the-annual-drill-for-business-continuity-plans-and-business"
+  },
+  {
+   "bytes": null,
+   "categories": [
+    "Press Release"
+   ],
+   "date": "2026-12-06",
+   "id": "2f5e82d7961df40b",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "Central Bank of Egypt Launches the Second Version of the Egyptian Financial Cybersecurity Framework (EG-FinCSF v2.0)",
+   "url": "/en/news-publications/news/2026/12/06/15/31/eg-fincsf-v2,-d-,0"
+  },
   {
    "bytes": null,
    "categories": [
@@ -20002,13 +20059,13 @@
    "categories": [
     "Interviews, Talks and Speeches"
    ],
-   "changed_on": "2026-12-06",
+   "changed_on": "2026-12-13",
    "date": "2020-08-28",
    "id": "30c445285b9927b9",
    "is_file": true,
-   "last_modified": "Sun, 06 Dec 2026 13:12:17 GMT",
+   "last_modified": "Sun, 13 Dec 2026 18:57:55 GMT",
    "local": "corpus/files/30c445285b9927b9.html",
-   "sha256": "e6252136e9dc98603994a1c8fe9336d24fab26601c6859235986032d51efb9fa",
+   "sha256": "c5f7c746ea7c1d139a988b2b7d781b314992ea401769567028462333f7f759fd",
    "source": "News",
    "title": "Statement by the Central Bank Governor of Egypt at The African Development Bank Group Annual Meetings 2020",
    "url": "https://am.afdb.org/en/videos/2020-annual-meetings-governor-statement-egypt"
@@ -28926,7 +28983,7 @@
    "date": "2016-08-21",
    "id": "5eb7ca153695cef8",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 06:46:25 GMT",
+   "last_modified": "Fri, 06 May 2022 14:16:39 GMT",
    "local": "corpus/files/5eb7ca153695cef8.xlsx",
    "sha256": "a7570f018136f1b78caa09e6d5e899326a6d529a964a0ba0bf096e7c79b2431e",
    "source": "publications",
@@ -38404,7 +38461,7 @@
    "date": "2007-03-01",
    "id": "aaaf3f5c1b39367c",
    "is_file": true,
-   "last_modified": "Wed, 18 May 2022 14:01:06 GMT",
+   "last_modified": "Tue, 19 Apr 2022 12:46:30 GMT",
    "local": "corpus/files/aaaf3f5c1b39367c.pdf",
    "sha256": "fd925d792c1c4eab79cc0b94763af4df48d3bb712f5598eef9cc94ba218cfc8f",
    "source": "publications",
