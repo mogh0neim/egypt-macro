@@ -1,17 +1,73 @@
 {
  "note": "When the Monetary Policy Committee meets next. CBE publishes the year's schedule on the page named in source_url, which renders the dates client-side from POST /api/sitecore/MPCMeetings/GetMPCMeetingsDetails (a GET there answers 404). ingest/fetch_mpc_calendar.py reads that endpoint every day and rewrites the current and later years here; checked_on is the day the list last changed. If CBE cannot be read, the dates already here stay, so they can still be typed in by hand from that page.",
  "source_url": "https://www.cbe.org.eg/en/monetary-policy/mpc-meetings-schedule",
- "checked_on": "2026-10-11",
+ "checked_on": "2026-12-19",
  "warn_below": 2,
  "warning": "summarise.py --calendar warns on the run page when fewer than warn_below meetings are still in the future. It never turns the run red: CBE publishes the following year's schedule late in the preceding one.",
  "meetings": [
-  { "date": "2026-02-12", "year": 2026 },
-  { "date": "2026-04-02", "year": 2026 },
-  { "date": "2026-05-21", "year": 2026 },
-  { "date": "2026-07-09", "year": 2026 },
-  { "date": "2026-08-20", "year": 2026 },
-  { "date": "2026-09-24", "year": 2026 },
-  { "date": "2026-10-29", "year": 2026 },
-  { "date": "2026-12-17", "year": 2026 }
+  {
+   "date": "2026-02-12",
+   "year": 2026
+  },
+  {
+   "date": "2026-04-02",
+   "year": 2026
+  },
+  {
+   "date": "2026-05-21",
+   "year": 2026
+  },
+  {
+   "date": "2026-07-09",
+   "year": 2026
+  },
+  {
+   "date": "2026-08-20",
+   "year": 2026
+  },
+  {
+   "date": "2026-09-24",
+   "year": 2026
+  },
+  {
+   "date": "2026-10-29",
+   "year": 2026
+  },
+  {
+   "date": "2026-12-17",
+   "year": 2026
+  },
+  {
+   "date": "2027-01-28",
+   "year": 2027
+  },
+  {
+   "date": "2027-03-25",
+   "year": 2027
+  },
+  {
+   "date": "2027-04-22",
+   "year": 2027
+  },
+  {
+   "date": "2027-06-03",
+   "year": 2027
+  },
+  {
+   "date": "2027-07-29",
+   "year": 2027
+  },
+  {
+   "date": "2027-09-23",
+   "year": 2027
+  },
+  {
+   "date": "2027-11-18",
+   "year": 2027
+  },
+  {
+   "date": "2027-12-23",
+   "year": 2027
+  }
  ]
 }

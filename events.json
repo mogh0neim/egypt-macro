@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "note": "FX events are detected from a >4.0% single-day move in EG.FX.OFF.USD.SELL. Labels are added by hand and preserved across regeneration.",
  "fx_regimes": [
   {
@@ -720,6 +720,19 @@
     "discount_rate": 20.5
    },
    "url": "https://www.cbe.org.eg/en/news-publications/news/2026/10/29/13/08/mpc-press-release-29-october-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "mpc",
+   "label": "MPC Press Release 17 December 2026",
+   "decision": "hold",
+   "rates": {
+    "deposit_rate": 20.0,
+    "lending_rate": 21.0,
+    "main_operation_rate": 20.5,
+    "discount_rate": 20.5
+   },
+   "url": "https://www.cbe.org.eg/en/news-publications/news/2026/12/17/15/57/mpc-press-release-17-december-2026"
   }
  ]
 }
