@@ -1,7 +1,11 @@
 {
- "extracted": 0,
- "pages": 0,
- "by_language": {},
+ "extracted": 3,
+ "pages": 18,
+ "by_language": {
+  "en": 1,
+  "unknown": 1,
+  "ar": 1
+ },
  "needs_ocr_count": 0,
  "needs_ocr": [],
  "failed": []

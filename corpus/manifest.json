@@ -1,15 +1,91 @@
 {
  "by_source": {
-  "News": 818,
-  "circulars": 408,
-  "publications": 1416
+  "News": 820,
+  "circulars": 410,
+  "publications": 1417
  },
- "count": 2642,
+ "count": 2647,
  "date_range": [
   "2002-04-01",
-  "2026-12-10"
+  "2026-12-17"
  ],
  "documents": [
+  {
+   "bytes": 518073,
+   "categories": [
+    "Monetary Policy",
+    "Monetary Policy Inflation Note"
+   ],
+   "date": "2026-12-17",
+   "id": "bb9fc219e733bd36",
+   "is_file": true,
+   "last_modified": "Thu, 17 Dec 2026 10:35:09 GMT",
+   "local": "corpus/files/bb9fc219e733bd36.pdf",
+   "sha256": "80b2d4f288facc815f1707031fc3285a67b2f509b3c6126a8bc528c2161d5008",
+   "source": "publications",
+   "title": "Monetary Policy Inflation Note November 2026",
+   "url": "/-/media/project/cbe/listing/publication/2026/november/inf_nov-2026-en.pdf"
+  },
+  {
+   "bytes": null,
+   "categories": [
+    "MPC Press Release",
+    "Monetary Policy"
+   ],
+   "date": "2026-12-17",
+   "id": "2774fb587232ae81",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "MPC Press Release 17 December 2026",
+   "url": "/en/news-publications/news/2026/12/17/15/57/mpc-press-release-17-december-2026"
+  },
+  {
+   "bytes": null,
+   "categories": [
+    "Press Release",
+    "Remittances"
+   ],
+   "date": "2026-12-16",
+   "id": "2ceac330a245334c",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "Remittances from Egyptians Working Abroad Record USD 42.5 Billion during the First Ten Months of 2026",
+   "url": "/en/news-publications/news/2026/12/16/10/55/remittances-oct-2026"
+  },
+  {
+   "bytes": 731045,
+   "categories": [
+    "Industrial sector initiative"
+   ],
+   "date": "2026-12-15",
+   "id": "3db9e6d225dae9d7",
+   "is_file": true,
+   "last_modified": "Tue, 15 Dec 2026 16:05:09 GMT",
+   "local": "corpus/files/3db9e6d225dae9d7.pdf",
+   "sha256": "a5348dc096b26c5420759f1617334e9b9dff638353ab714c35b27bed9daf845e",
+   "source": "circulars",
+   "title": "Circular dated 15 December 2026 regarding PM\u2019s approval on issuing an initiative to Support the Industrial Sector\u2019s Transition to Solar Energy",
+   "url": "/-/media/project/cbe/listing/circulars/2026/december/circular-dated-15-december-2026-regarding-pms-approval-on-issuing-an-initiative-to-support-the-indus.pdf"
+  },
+  {
+   "bytes": 89662,
+   "categories": [
+    "Banking Practices"
+   ],
+   "date": "2026-12-15",
+   "id": "2ba3fda7898601bf",
+   "is_file": true,
+   "last_modified": "Tue, 15 Dec 2026 15:36:05 GMT",
+   "local": "corpus/files/2ba3fda7898601bf.pdf",
+   "sha256": "f5d4a540bd29b7b6bb9eb3ec28a3953d26aae5cc2cc518e02fd0016fcbcfd847",
+   "source": "circulars",
+   "title": "Circular dated 15 December 2026 following circular regarding the responsibilities of the fraud combating unit in banks",
+   "url": "/-/media/project/cbe/listing/circulars/2026/december/circular-dated-15-december-2026-following-circular-regarding-the-responsibilities-of-the-fraud-comba.pdf"
+  },
   {
    "bytes": null,
    "categories": [
@@ -20059,13 +20135,13 @@
    "categories": [
     "Interviews, Talks and Speeches"
    ],
-   "changed_on": "2026-12-13",
+   "changed_on": "2026-12-20",
    "date": "2020-08-28",
    "id": "30c445285b9927b9",
    "is_file": true,
-   "last_modified": "Sun, 13 Dec 2026 18:57:55 GMT",
+   "last_modified": "Sun, 20 Dec 2026 10:18:36 GMT",
    "local": "corpus/files/30c445285b9927b9.html",
-   "sha256": "c5f7c746ea7c1d139a988b2b7d781b314992ea401769567028462333f7f759fd",
+   "sha256": "0580fa8367ac9214a200f703d49567930b5020a2346966eb2c09321351d26206",
    "source": "News",
    "title": "Statement by the Central Bank Governor of Egypt at The African Development Bank Group Annual Meetings 2020",
    "url": "https://am.afdb.org/en/videos/2020-annual-meetings-governor-statement-egypt"
@@ -28983,7 +29059,7 @@
    "date": "2016-08-21",
    "id": "5eb7ca153695cef8",
    "is_file": true,
-   "last_modified": "Fri, 06 May 2022 14:16:39 GMT",
+   "last_modified": "Thu, 19 May 2022 06:46:25 GMT",
    "local": "corpus/files/5eb7ca153695cef8.xlsx",
    "sha256": "a7570f018136f1b78caa09e6d5e899326a6d529a964a0ba0bf096e7c79b2431e",
    "source": "publications",
@@ -38461,7 +38537,7 @@
    "date": "2007-03-01",
    "id": "aaaf3f5c1b39367c",
    "is_file": true,
-   "last_modified": "Tue, 19 Apr 2022 12:46:30 GMT",
+   "last_modified": "Wed, 18 May 2022 14:01:06 GMT",
    "local": "corpus/files/aaaf3f5c1b39367c.pdf",
    "sha256": "fd925d792c1c4eab79cc0b94763af4df48d3bb712f5598eef9cc94ba218cfc8f",
    "source": "publications",
