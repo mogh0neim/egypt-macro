@@ -5,11 +5,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2306,
+  "n": 2307,
   "first_period": "2017-07-02",
-  "last_period": "2026-12-24",
-  "last": 20.8013,
-  "previous": 20.7979,
+  "last_period": "2026-12-27",
+  "last": 20.8125,
+  "previous": 20.8013,
   "highest": {
    "value": 29.4336,
    "period": "2025-04-22"
@@ -18,7 +18,7 @@
    "value": 9.2586,
    "period": "2022-01-03"
   },
-  "median": 17.71355,
+  "median": 17.7137,
   "biggest_move": {
    "period": "2024-06-23",
    "pct_change": 1.94,
@@ -32,11 +32,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2406,
+  "n": 2407,
   "first_period": "2017-01-31",
-  "last_period": "2026-12-24",
-  "last": 20.5632,
-  "previous": 20.5517,
+  "last_period": "2026-12-27",
+  "last": 20.5605,
+  "previous": 20.5632,
   "highest": {
    "value": 27.9057,
    "period": "2025-02-13"
@@ -59,11 +59,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2363,
+  "n": 2364,
   "first_period": "2017-04-02",
-  "last_period": "2026-12-24",
-  "last": 20.4629,
-  "previous": 20.4493,
+  "last_period": "2026-12-27",
+  "last": 20.5067,
+  "previous": 20.4629,
   "highest": {
    "value": 28.4627,
    "period": "2025-04-08"
@@ -72,7 +72,7 @@
    "value": 9.0936,
    "period": "2021-12-28"
   },
-  "median": 17.3294,
+  "median": 17.3296,
   "biggest_move": {
    "period": "2024-04-15",
    "pct_change": 2.76,
@@ -86,20 +86,20 @@
   "family": "rates",
   "freq": "D",
   "unit": "index",
-  "n": 2426,
+  "n": 2427,
   "first_period": "2017-01-02",
-  "last_period": "2026-12-24",
-  "last": 5556.7982,
-  "previous": 5553.65254,
+  "last_period": "2026-12-27",
+  "last": 5566.27303,
+  "previous": 5556.7982,
   "highest": {
-   "value": 5556.7982,
-   "period": "2026-12-24"
+   "value": 5566.27303,
+   "period": "2026-12-27"
   },
   "lowest": {
    "value": 1000.0,
    "period": "2017-01-02"
   },
-  "median": 2024.156315,
+  "median": 2024.39,
   "biggest_move": {
    "period": "2024-06-23",
    "pct_change": 0.76,
@@ -113,11 +113,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2426,
+  "n": 2427,
   "first_period": "2016-12-29",
-  "last_period": "2026-12-23",
-  "last": 20.391,
-  "previous": 20.396,
+  "last_period": "2026-12-24",
+  "last": 20.461,
+  "previous": 20.391,
   "highest": {
    "value": 27.75,
    "period": "2025-02-09"
@@ -140,11 +140,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2426,
+  "n": 2427,
   "first_period": "2016-12-29",
-  "last_period": "2026-12-23",
-  "last": 19689.6,
-  "previous": 18230.1,
+  "last_period": "2026-12-24",
+  "last": 8485.4,
+  "previous": 19689.6,
   "highest": {
    "value": 105031.5,
    "period": "2024-03-05"
@@ -153,7 +153,7 @@
    "value": 310.8,
    "period": "2018-02-14"
   },
-  "median": 10783.5,
+  "median": 10780.0,
   "biggest_move": {
    "period": "2024-02-13",
    "pct_change": 1820.0,
@@ -445,11 +445,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per USD",
-  "n": 5382,
+  "n": 5383,
   "first_period": "2004-12-23",
-  "last_period": "2026-12-24",
-  "last": 53.9137,
-  "previous": 53.9168,
+  "last_period": "2026-12-27",
+  "last": 53.8864,
+  "previous": 53.9137,
   "highest": {
    "value": 56.2819,
    "period": "2026-10-26"
@@ -472,11 +472,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 14.6531,
-  "previous": 14.6629,
+  "last_period": "2026-12-27",
+  "last": 14.6561,
+  "previous": 14.6531,
   "highest": {
    "value": 15.306,
    "period": "2026-10-26"
@@ -485,7 +485,7 @@
    "value": 1.9447,
    "period": "2014-12-14"
   },
-  "median": 4.8527,
+  "median": 4.85275,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 60.43,
@@ -499,11 +499,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 14.6848,
-  "previous": 14.6923,
+  "last_period": "2026-12-27",
+  "last": 14.6837,
+  "previous": 14.6848,
   "highest": {
    "value": 15.3378,
    "period": "2026-10-26"
@@ -512,7 +512,7 @@
    "value": 1.9539,
    "period": "2014-11-25"
   },
-  "median": 4.8824,
+  "median": 4.88255,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 60.76,
@@ -526,11 +526,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 62.1503,
-  "previous": 62.1291,
+  "last_period": "2026-12-27",
+  "last": 62.2983,
+  "previous": 62.1503,
   "highest": {
    "value": 68.4352,
    "period": "2026-05-05"
@@ -539,7 +539,7 @@
    "value": 6.9946,
    "period": "2015-01-14"
   },
-  "median": 18.0422,
+  "median": 18.04225,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 60.83,
@@ -553,11 +553,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 62.4387,
-  "previous": 62.4307,
+  "last_period": "2026-12-27",
+  "last": 62.5661,
+  "previous": 62.4387,
   "highest": {
    "value": 68.5889,
    "period": "2026-05-05"
@@ -566,7 +566,7 @@
    "value": 7.0275,
    "period": "2015-01-14"
   },
-  "median": 18.1551,
+  "median": 18.1555,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 60.65,
@@ -580,11 +580,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 8.0341,
-  "previous": 8.0277,
+  "last_period": "2026-12-27",
+  "last": 8.05,
+  "previous": 8.0341,
   "highest": {
    "value": 19.3719,
    "period": "2022-09-15"
@@ -593,7 +593,7 @@
    "value": 1.1476,
    "period": "2014-12-24"
   },
-  "median": 2.64235,
+  "median": 2.6425,
   "biggest_move": {
    "period": "2022-09-15",
    "pct_change": 597.48,
@@ -607,11 +607,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 8.0741,
-  "previous": 8.0519,
+  "last_period": "2026-12-27",
+  "last": 8.0727,
+  "previous": 8.0741,
   "highest": {
    "value": 19.4483,
    "period": "2022-09-15"
@@ -620,7 +620,7 @@
    "value": 1.153,
    "period": "2014-12-24"
   },
-  "median": 2.6593,
+  "median": 2.6595,
   "biggest_move": {
    "period": "2022-09-15",
    "pct_change": 597.17,
@@ -634,11 +634,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 57.451,
-  "previous": 57.4791,
+  "last_period": "2026-12-27",
+  "last": 57.584,
+  "previous": 57.451,
   "highest": {
    "value": 63.2016,
    "period": "2026-04-07"
@@ -647,7 +647,7 @@
    "value": 7.9783,
    "period": "2015-03-15"
   },
-  "median": 20.05675,
+  "median": 20.057,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 60.77,
@@ -661,11 +661,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 57.7465,
-  "previous": 57.9141,
+  "last_period": "2026-12-27",
+  "last": 57.7503,
+  "previous": 57.7465,
   "highest": {
    "value": 63.3281,
    "period": "2026-04-07"
@@ -674,7 +674,7 @@
    "value": 1.954,
    "period": "2014-11-27"
   },
-  "median": 20.20525,
+  "median": 20.209,
   "biggest_move": {
    "period": "2014-12-03",
    "pct_change": 352.87,
@@ -688,11 +688,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 68.6096,
-  "previous": 68.6819,
+  "last_period": "2026-12-27",
+  "last": 68.7488,
+  "previous": 68.6096,
   "highest": {
    "value": 75.0232,
    "period": "2026-10-26"
@@ -701,7 +701,7 @@
    "value": 10.7386,
    "period": "2016-10-25"
   },
-  "median": 23.0011,
+  "median": 23.0032,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 60.9,
@@ -715,11 +715,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 68.9636,
-  "previous": 69.089,
+  "last_period": "2026-12-27",
+  "last": 69.0275,
+  "previous": 68.9636,
   "highest": {
    "value": 75.4045,
    "period": "2026-10-26"
@@ -728,7 +728,7 @@
    "value": 10.7688,
    "period": "2016-10-25"
   },
-  "median": 23.1399,
+  "median": 23.1411,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 62.59,
@@ -742,11 +742,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 33.2315,
-  "previous": 33.2878,
+  "last_period": "2026-12-27",
+  "last": 33.2296,
+  "previous": 33.2315,
   "highest": {
    "value": 36.3054,
    "period": "2025-04-22"
@@ -755,7 +755,7 @@
    "value": 5.9465,
    "period": "2014-12-24"
   },
-  "median": 15.7311,
+  "median": 15.73375,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 61.37,
@@ -769,11 +769,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 33.3447,
-  "previous": 33.4069,
+  "last_period": "2026-12-27",
+  "last": 33.3345,
+  "previous": 33.3447,
   "highest": {
    "value": 36.387,
    "period": "2025-04-22"
@@ -782,7 +782,7 @@
    "value": 5.9741,
    "period": "2014-12-24"
   },
-  "median": 15.8506,
+  "median": 15.8517,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 61.19,
@@ -796,11 +796,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 173.6118,
-  "previous": 173.713,
+  "last_period": "2026-12-27",
+  "last": 173.6234,
+  "previous": 173.6118,
   "highest": {
    "value": 182.5838,
    "period": "2026-10-26"
@@ -823,11 +823,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2886,
+  "n": 2887,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 173.8782,
-  "previous": 173.9767,
+  "last_period": "2026-12-27",
+  "last": 173.8899,
+  "previous": 173.8782,
   "highest": {
    "value": 182.8491,
    "period": "2026-10-26"
@@ -836,7 +836,7 @@
    "value": 24.3964,
    "period": "2015-01-12"
   },
-  "median": 59.15985,
+  "median": 59.1605,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 60.35,
@@ -850,11 +850,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 14.3477,
-  "previous": 14.3568,
+  "last_period": "2026-12-27",
+  "last": 14.3437,
+  "previous": 14.3477,
   "highest": {
    "value": 14.9798,
    "period": "2026-10-26"
@@ -863,7 +863,7 @@
    "value": 1.9023,
    "period": "2015-01-08"
   },
-  "median": 4.7527,
+  "median": 4.75285,
   "biggest_move": {
    "period": "2025-07-10",
    "pct_change": 106.25,
@@ -877,11 +877,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2885,
+  "n": 2886,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 14.3782,
-  "previous": 14.3852,
+  "last_period": "2026-12-27",
+  "last": 14.3734,
+  "previous": 14.3782,
   "highest": {
    "value": 15.01,
    "period": "2026-10-26"
@@ -904,11 +904,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2887,
+  "n": 2888,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 53.8283,
-  "previous": 53.8589,
+  "last_period": "2026-12-27",
+  "last": 53.8319,
+  "previous": 53.8283,
   "highest": {
    "value": 56.2267,
    "period": "2026-10-26"
@@ -917,7 +917,7 @@
    "value": 7.1431,
    "period": "2014-12-14"
   },
-  "median": 17.8243,
+  "median": 17.82435,
   "biggest_move": {
    "period": "2024-03-06",
    "pct_change": 60.42,
@@ -931,11 +931,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 2887,
+  "n": 2888,
   "first_period": "2014-11-25",
-  "last_period": "2026-12-24",
-  "last": 53.9283,
-  "previous": 53.9589,
+  "last_period": "2026-12-27",
+  "last": 53.9319,
+  "previous": 53.9283,
   "highest": {
    "value": 56.3267,
    "period": "2026-10-26"
@@ -958,11 +958,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 14.6603,
-  "previous": 14.6607,
+  "last_period": "2026-12-27",
+  "last": 14.6501,
+  "previous": 14.6603,
   "highest": {
    "value": 15.3038,
    "period": "2026-10-26"
@@ -985,10 +985,10 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 14.6989,
+  "last_period": "2026-12-27",
+  "last": 14.6918,
   "previous": 14.6989,
   "highest": {
    "value": 15.3424,
@@ -1012,11 +1012,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 35.0742,
-  "previous": 34.9468,
+  "last_period": "2026-12-27",
+  "last": 35.1049,
+  "previous": 35.0742,
   "highest": {
    "value": 39.5174,
    "period": "2026-10-26"
@@ -1039,11 +1039,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 35.1754,
-  "previous": 35.0479,
+  "last_period": "2026-12-27",
+  "last": 35.2007,
+  "previous": 35.1754,
   "highest": {
    "value": 39.6205,
    "period": "2026-10-26"
@@ -1052,7 +1052,7 @@
    "value": 3.397,
    "period": "2008-10-27"
   },
-  "median": 6.7075,
+  "median": 6.70755,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.94,
@@ -1066,11 +1066,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 142.7549,
-  "previous": 142.8005,
+  "last_period": "2026-12-27",
+  "last": 142.6829,
+  "previous": 142.7549,
   "highest": {
    "value": 148.9864,
    "period": "2026-10-26"
@@ -1093,11 +1093,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 143.237,
-  "previous": 143.2073,
+  "last_period": "2026-12-27",
+  "last": 143.1642,
+  "previous": 143.237,
   "highest": {
    "value": 149.4329,
    "period": "2026-10-26"
@@ -1106,7 +1106,7 @@
    "value": 14.0857,
    "period": "2008-08-07"
   },
-  "median": 21.0512,
+  "median": 21.05205,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.71,
@@ -1120,11 +1120,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 37.4856,
-  "previous": 37.4615,
+  "last_period": "2026-12-27",
+  "last": 37.5215,
+  "previous": 37.4856,
   "highest": {
    "value": 40.0974,
    "period": "2026-10-26"
@@ -1133,7 +1133,7 @@
    "value": 4.334,
    "period": "2008-10-27"
   },
-  "median": 6.708,
+  "median": 6.70825,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.65,
@@ -1147,11 +1147,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 37.5901,
-  "previous": 37.5635,
+  "last_period": "2026-12-27",
+  "last": 37.6234,
+  "previous": 37.5901,
   "highest": {
    "value": 40.2049,
    "period": "2026-10-26"
@@ -1160,7 +1160,7 @@
    "value": 4.3502,
    "period": "2008-10-27"
   },
-  "median": 6.7274,
+  "median": 6.72775,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.47,
@@ -1174,11 +1174,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 62.2477,
-  "previous": 62.1434,
+  "last_period": "2026-12-27",
+  "last": 62.3605,
+  "previous": 62.2477,
   "highest": {
    "value": 68.5346,
    "period": "2026-05-05"
@@ -1187,7 +1187,7 @@
    "value": 4.3403,
    "period": "2006-02-28"
   },
-  "median": 8.1746,
+  "median": 8.1811,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.23,
@@ -1201,11 +1201,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 62.4299,
-  "previous": 62.3254,
+  "last_period": "2026-12-27",
+  "last": 62.5284,
+  "previous": 62.4299,
   "highest": {
    "value": 68.7309,
    "period": "2026-05-05"
@@ -1214,7 +1214,7 @@
    "value": 4.3564,
    "period": "2006-02-28"
   },
-  "median": 8.1993,
+  "median": 8.20755,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.12,
@@ -1228,11 +1228,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 4557,
+  "n": 4558,
   "first_period": "2006-08-26",
-  "last_period": "2026-12-24",
-  "last": 8.0609,
-  "previous": 8.0327,
+  "last_period": "2026-12-27",
+  "last": 8.0553,
+  "previous": 8.0609,
   "highest": {
    "value": 8.4298,
    "period": "2026-10-26"
@@ -1241,7 +1241,7 @@
    "value": 0.7328,
    "period": "2007-11-05"
   },
-  "median": 2.2845,
+  "median": 2.28465,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.75,
@@ -1255,11 +1255,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 4557,
+  "n": 4558,
   "first_period": "2006-08-26",
-  "last_period": "2026-12-24",
-  "last": 8.083,
-  "previous": 8.0549,
+  "last_period": "2026-12-27",
+  "last": 8.0762,
+  "previous": 8.083,
   "highest": {
    "value": 8.451,
    "period": "2026-10-26"
@@ -1268,7 +1268,7 @@
    "value": 0.7356,
    "period": "2007-11-05"
   },
-  "median": 2.3041,
+  "median": 2.3043,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.6,
@@ -1282,11 +1282,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5258,
+  "n": 5259,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 7.7011,
-  "previous": 7.6933,
+  "last_period": "2026-12-27",
+  "last": 7.7052,
+  "previous": 7.7011,
   "highest": {
    "value": 8.4532,
    "period": "2026-04-07"
@@ -1295,7 +1295,7 @@
    "value": 0.8982,
    "period": "2005-11-16"
   },
-  "median": 1.29985,
+  "median": 1.2999,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.83,
@@ -1309,11 +1309,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5258,
+  "n": 5259,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 7.722,
-  "previous": 7.7141,
+  "last_period": "2026-12-27",
+  "last": 7.7258,
+  "previous": 7.722,
   "highest": {
    "value": 8.4753,
    "period": "2026-04-07"
@@ -1336,11 +1336,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 57.5649,
-  "previous": 57.5088,
+  "last_period": "2026-12-27",
+  "last": 57.5628,
+  "previous": 57.5649,
   "highest": {
    "value": 63.1676,
    "period": "2026-04-07"
@@ -1349,7 +1349,7 @@
    "value": 6.698,
    "period": "2005-11-16"
   },
-  "median": 9.69045,
+  "median": 9.6917,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.86,
@@ -1363,11 +1363,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 57.7242,
-  "previous": 57.6682,
+  "last_period": "2026-12-27",
+  "last": 57.738,
+  "previous": 57.7242,
   "highest": {
    "value": 63.3349,
    "period": "2026-04-07"
@@ -1376,7 +1376,7 @@
    "value": 6.7231,
    "period": "2005-11-16"
   },
-  "median": 9.71875,
+  "median": 9.7198,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.66,
@@ -1390,11 +1390,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 68.813,
-  "previous": 68.6821,
+  "last_period": "2026-12-27",
+  "last": 68.8806,
+  "previous": 68.813,
   "highest": {
    "value": 75.0438,
    "period": "2026-10-26"
@@ -1403,7 +1403,7 @@
    "value": 1.1424,
    "period": "2016-02-02"
   },
-  "median": 11.96265,
+  "median": 11.963,
   "biggest_move": {
    "period": "2016-02-03",
    "pct_change": 879.81,
@@ -1417,11 +1417,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 69.012,
-  "previous": 68.8757,
+  "last_period": "2026-12-27",
+  "last": 69.0633,
+  "previous": 69.012,
   "highest": {
    "value": 75.24,
    "period": "2026-10-26"
@@ -1430,7 +1430,7 @@
    "value": 7.6469,
    "period": "2009-01-22"
   },
-  "median": 11.99755,
+  "median": 11.9979,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 68.71,
@@ -1444,11 +1444,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5258,
+  "n": 5259,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 75.837,
-  "previous": 75.8411,
+  "last_period": "2026-12-27",
+  "last": 75.7988,
+  "previous": 75.837,
   "highest": {
    "value": 79.1726,
    "period": "2026-10-26"
@@ -1471,11 +1471,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5258,
+  "n": 5259,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 76.2474,
-  "previous": 76.2518,
+  "last_period": "2026-12-27",
+  "last": 76.2086,
+  "previous": 76.2474,
   "highest": {
    "value": 79.592,
    "period": "2026-10-26"
@@ -1498,11 +1498,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 33.2393,
-  "previous": 33.2863,
+  "last_period": "2026-12-27",
+  "last": 33.2348,
+  "previous": 33.2393,
   "highest": {
    "value": 36.3485,
    "period": "2025-04-22"
@@ -1525,11 +1525,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 33.3353,
-  "previous": 33.3764,
+  "last_period": "2026-12-27",
+  "last": 33.3225,
+  "previous": 33.3353,
   "highest": {
    "value": 36.4454,
    "period": "2025-04-22"
@@ -1538,7 +1538,7 @@
    "value": 4.607,
    "period": "2007-06-24"
   },
-  "median": 7.86455,
+  "median": 7.8649,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.9,
@@ -1552,11 +1552,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 173.6072,
-  "previous": 173.6167,
+  "last_period": "2026-12-27",
+  "last": 173.5197,
+  "previous": 173.6072,
   "highest": {
    "value": 182.4787,
    "period": "2026-10-26"
@@ -1565,7 +1565,7 @@
    "value": 18.5944,
    "period": "2009-02-05"
   },
-  "median": 26.12475,
+  "median": 26.1312,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.61,
@@ -1579,11 +1579,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 174.1111,
-  "previous": 174.1212,
+  "last_period": "2026-12-27",
+  "last": 174.0226,
+  "previous": 174.1111,
   "highest": {
    "value": 182.988,
    "period": "2026-10-26"
@@ -1592,7 +1592,7 @@
    "value": 18.8512,
    "period": "2009-02-05"
   },
-  "median": 26.22055,
+  "median": 26.2223,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.29,
@@ -1606,11 +1606,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5258,
+  "n": 5259,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 5.4072,
-  "previous": 5.413,
+  "last_period": "2026-12-27",
+  "last": 5.4081,
+  "previous": 5.4072,
   "highest": {
    "value": 6.0431,
    "period": "2026-11-01"
@@ -1619,7 +1619,7 @@
    "value": 0.7662,
    "period": "2009-01-15"
   },
-  "median": 1.16625,
+  "median": 1.1663,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 67.02,
@@ -1633,11 +1633,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5258,
+  "n": 5259,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 5.4304,
-  "previous": 5.4297,
+  "last_period": "2026-12-27",
+  "last": 5.4264,
+  "previous": 5.4304,
   "highest": {
    "value": 6.08,
    "period": "2026-11-01"
@@ -1646,7 +1646,7 @@
    "value": 0.7693,
    "period": "2009-01-15"
   },
-  "median": 1.17035,
+  "median": 1.1704,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.91,
@@ -1660,11 +1660,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 139.8081,
-  "previous": 139.852,
+  "last_period": "2026-12-27",
+  "last": 139.7376,
+  "previous": 139.8081,
   "highest": {
    "value": 145.9915,
    "period": "2026-10-26"
@@ -1687,11 +1687,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 140.2633,
-  "previous": 140.235,
+  "last_period": "2026-12-27",
+  "last": 140.1921,
+  "previous": 140.2633,
   "highest": {
    "value": 146.3704,
    "period": "2026-10-26"
@@ -1714,11 +1714,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 14.7377,
-  "previous": 14.7401,
+  "last_period": "2026-12-27",
+  "last": 14.7525,
+  "previous": 14.7377,
   "highest": {
    "value": 15.4091,
    "period": "2026-10-26"
@@ -1741,11 +1741,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5259,
+  "n": 5260,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 14.8452,
-  "previous": 14.8416,
+  "last_period": "2026-12-27",
+  "last": 14.8149,
+  "previous": 14.8452,
   "highest": {
    "value": 15.4726,
    "period": "2026-10-26"
@@ -1754,7 +1754,7 @@
    "value": 0.8652,
    "period": "2006-03-02"
   },
-  "median": 2.1813,
+  "median": 2.18135,
   "biggest_move": {
    "period": "2006-03-05",
    "pct_change": 82.42,
@@ -1768,11 +1768,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 14.3504,
-  "previous": 14.3512,
+  "last_period": "2026-12-27",
+  "last": 14.3428,
+  "previous": 14.3504,
   "highest": {
    "value": 14.9772,
    "period": "2026-10-26"
@@ -1781,7 +1781,7 @@
    "value": 1.4103,
    "period": "2008-08-07"
   },
-  "median": 2.11165,
+  "median": 2.1117,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.86,
@@ -1795,11 +1795,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 14.3897,
-  "previous": 14.3906,
+  "last_period": "2026-12-27",
+  "last": 14.3821,
+  "previous": 14.3897,
   "highest": {
    "value": 15.0158,
    "period": "2026-10-26"
@@ -1822,11 +1822,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 5.1183,
-  "previous": 5.1195,
+  "last_period": "2026-12-27",
+  "last": 5.1224,
+  "previous": 5.1183,
   "highest": {
    "value": 5.7893,
    "period": "2026-04-30"
@@ -1835,7 +1835,7 @@
    "value": 0.6083,
    "period": "2009-03-02"
   },
-  "median": 1.0676,
+  "median": 1.0677,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.55,
@@ -1849,11 +1849,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 5.1354,
-  "previous": 5.1367,
+  "last_period": "2026-12-27",
+  "last": 5.1405,
+  "previous": 5.1354,
   "highest": {
    "value": 5.8301,
    "period": "2026-05-03"
@@ -1862,7 +1862,7 @@
    "value": 0.6111,
    "period": "2009-03-02"
   },
-  "median": 1.07125,
+  "median": 1.0713,
   "biggest_move": {
    "period": "2016-11-03",
    "pct_change": 66.45,
@@ -1876,11 +1876,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 53.8443,
-  "previous": 53.8472,
+  "last_period": "2026-12-27",
+  "last": 53.8171,
+  "previous": 53.8443,
   "highest": {
    "value": 56.2126,
    "period": "2026-10-26"
@@ -1903,11 +1903,11 @@
   "family": "fx",
   "freq": "D",
   "unit": "EGP per unit of foreign currency",
-  "n": 5260,
+  "n": 5261,
   "first_period": "2005-01-02",
-  "last_period": "2026-12-24",
-  "last": 53.9831,
-  "previous": 53.9863,
+  "last_period": "2026-12-27",
+  "last": 53.9557,
+  "previous": 53.9831,
   "highest": {
    "value": 56.3511,
    "period": "2026-10-26"
@@ -2341,11 +2341,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2288,
+  "n": 2289,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
-  "last": 20.418,
-  "previous": 20.35,
+  "last_period": "2026-12-24",
+  "last": 20.504,
+  "previous": 20.418,
   "highest": {
    "value": 27.75,
    "period": "2024-03-07"
@@ -2354,7 +2354,7 @@
    "value": 0.1,
    "period": "2013-04-14"
   },
-  "median": 11.3355,
+  "median": 11.346,
   "biggest_move": {
    "period": "2013-04-17",
    "pct_change": 9801.96,
@@ -2395,11 +2395,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 4000,
+  "n": 4001,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
-  "last": 20.382,
-  "previous": 20.391,
+  "last_period": "2026-12-24",
+  "last": 20.451,
+  "previous": 20.382,
   "highest": {
    "value": 27.735,
    "period": "2025-02-09"
@@ -2408,7 +2408,7 @@
    "value": 0.1,
    "period": "2013-04-10"
   },
-  "median": 11.306,
+  "median": 11.307,
   "biggest_move": {
    "period": "2013-04-17",
    "pct_change": 9938.0,
@@ -2422,9 +2422,9 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
+  "last_period": "2026-12-24",
   "last": 0.0,
   "previous": 0.0,
   "highest": {
@@ -2449,11 +2449,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
+  "last_period": "2026-12-24",
   "last": 0.0,
-  "previous": 12550.0,
+  "previous": 0.0,
   "highest": {
    "value": 95581.0,
    "period": "2024-06-11"
@@ -2476,11 +2476,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
-  "last": 35500.0,
-  "previous": 0.0,
+  "last_period": "2026-12-24",
+  "last": 34500.0,
+  "previous": 35500.0,
   "highest": {
    "value": 106175.0,
    "period": "2026-05-19"
@@ -2505,9 +2505,9 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
+  "last_period": "2026-12-24",
   "last": 0.0,
   "previous": 0.0,
   "highest": {
@@ -2532,11 +2532,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
-  "last": 28128.0,
-  "previous": 26043.0,
+  "last_period": "2026-12-24",
+  "last": 12122.0,
+  "previous": 28128.0,
   "highest": {
    "value": 150045.0,
    "period": "2024-03-05"
@@ -2545,7 +2545,7 @@
    "value": 0.0,
    "period": "2010-08-12"
   },
-  "median": 7562.0,
+  "median": 7564.0,
   "biggest_move": {
    "period": "2010-12-15",
    "pct_change": 3350.0,
@@ -2561,11 +2561,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
-  "last": 63628.0,
-  "previous": 141773.0,
+  "last_period": "2026-12-24",
+  "last": 66929.4,
+  "previous": 63628.0,
   "highest": {
    "value": 252830.0,
    "period": "2026-04-28"
@@ -2574,7 +2574,7 @@
    "value": 0.0,
    "period": "2020-06-07"
   },
-  "median": 10112.5,
+  "median": 10115.0,
   "biggest_move": {
    "period": "2010-10-26",
    "pct_change": 3805.0,
@@ -2590,11 +2590,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "EGP million",
-  "n": 4010,
+  "n": 4011,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-23",
-  "last": 0.0,
-  "previous": 103180.0,
+  "last_period": "2026-12-24",
+  "last": 20307.4,
+  "previous": 0.0,
   "highest": {
    "value": 203115.0,
    "period": "2026-05-12"
@@ -2619,11 +2619,11 @@
   "family": "rates",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2309,
+  "n": 2310,
   "first_period": "2010-06-29",
-  "last_period": "2026-12-22",
-  "last": 20.534,
-  "previous": 20.7,
+  "last_period": "2026-12-24",
+  "last": 20.5,
+  "previous": 20.534,
   "highest": {
    "value": 27.77,
    "period": "2024-03-11"
@@ -2632,7 +2632,7 @@
    "value": 0.102,
    "period": "2013-04-11"
   },
-  "median": 10.021,
+  "median": 10.0215,
   "biggest_move": {
    "period": "2013-04-17",
    "pct_change": 9873.79,
@@ -5862,11 +5862,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2423,
+  "n": 2424,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 4191.1,
-  "previous": 34462.875,
+  "last_period": "2026-12-24",
+  "last": 37061.475,
+  "previous": 4191.1,
   "highest": {
    "value": 276575000.0,
    "period": "2018-12-19"
@@ -5875,7 +5875,7 @@
    "value": 0.0,
    "period": "2020-07-06"
   },
-  "median": 1292.275,
+  "median": 1293.5875,
   "biggest_move": {
    "period": "2018-12-19",
    "pct_change": 2348832171.76,
@@ -5891,11 +5891,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2420,
+  "n": 2421,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 26.255,
-  "previous": 26.16,
+  "last_period": "2026-12-24",
+  "last": 26.38,
+  "previous": 26.255,
   "highest": {
    "value": 31.336,
    "period": "2024-03-12"
@@ -5904,7 +5904,7 @@
    "value": 10.25,
    "period": "2020-04-12"
   },
-  "median": 18.5195,
+  "median": 18.53,
   "biggest_move": {
    "period": "2022-07-07",
    "pct_change": 24.77,
@@ -5918,11 +5918,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2463,
+  "n": 2464,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 28643.3,
-  "previous": 65974.925,
+  "last_period": "2026-12-24",
+  "last": 16144.875,
+  "previous": 28643.3,
   "highest": {
    "value": 1793925000.0,
    "period": "2018-12-19"
@@ -5931,7 +5931,7 @@
    "value": 0.275,
    "period": "2016-12-18"
   },
-  "median": 2600.475,
+  "median": 2600.6875,
   "biggest_move": {
    "period": "2018-12-19",
    "pct_change": 238197410.37,
@@ -5945,11 +5945,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2463,
+  "n": 2464,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 22.919,
-  "previous": 22.569,
+  "last_period": "2026-12-24",
+  "last": 22.468,
+  "previous": 22.919,
   "highest": {
    "value": 30.961,
    "period": "2024-11-25"
@@ -5958,7 +5958,7 @@
    "value": 9.162,
    "period": "2017-02-19"
   },
-  "median": 17.014,
+  "median": 17.018,
   "biggest_move": {
    "period": "2018-09-10",
    "pct_change": 88.92,
@@ -5972,11 +5972,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2453,
+  "n": 2454,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 8787.575,
-  "previous": 27888.2,
+  "last_period": "2026-12-24",
+  "last": 6932.175,
+  "previous": 8787.575,
   "highest": {
    "value": 4256050000.0,
    "period": "2018-12-19"
@@ -5985,7 +5985,7 @@
    "value": 0.025,
    "period": "2019-08-04"
   },
-  "median": 1036.15,
+  "median": 1036.2,
   "biggest_move": {
    "period": "2018-12-19",
    "pct_change": 306521326.0,
@@ -5999,11 +5999,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2453,
+  "n": 2454,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 24.545,
-  "previous": 24.177,
+  "last_period": "2026-12-24",
+  "last": 24.016,
+  "previous": 24.545,
   "highest": {
    "value": 31.097,
    "period": "2024-11-25"
@@ -6012,7 +6012,7 @@
    "value": 6.868,
    "period": "2017-02-14"
   },
-  "median": 17.835,
+  "median": 17.8405,
   "biggest_move": {
    "period": "2017-02-15",
    "pct_change": 141.74,
@@ -6026,11 +6026,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2462,
+  "n": 2463,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 14437.75,
-  "previous": 67235.075,
+  "last_period": "2026-12-24",
+  "last": 4301.825,
+  "previous": 14437.75,
   "highest": {
    "value": 5763850000.0,
    "period": "2018-12-19"
@@ -6039,7 +6039,7 @@
    "value": 0.225,
    "period": "2016-12-19"
   },
-  "median": 2354.4125,
+  "median": 2359.85,
   "biggest_move": {
    "period": "2018-12-19",
    "pct_change": 292365925.01,
@@ -6053,11 +6053,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2462,
+  "n": 2463,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 24.53,
-  "previous": 24.962,
+  "last_period": "2026-12-24",
+  "last": 24.813,
+  "previous": 24.53,
   "highest": {
    "value": 31.614,
    "period": "2024-12-11"
@@ -6066,7 +6066,7 @@
    "value": 6.461,
    "period": "2017-02-20"
   },
-  "median": 18.438,
+  "median": 18.44,
   "biggest_move": {
    "period": "2017-02-21",
    "pct_change": 159.99,
@@ -6080,11 +6080,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2461,
+  "n": 2462,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 13652.9,
-  "previous": 67752.5,
+  "last_period": "2026-12-24",
+  "last": 48501.475,
+  "previous": 13652.9,
   "highest": {
    "value": 1245900000.0,
    "period": "2018-12-19"
@@ -6093,7 +6093,7 @@
    "value": 0.4,
    "period": "2017-08-27"
   },
-  "median": 2341.0,
+  "median": 2343.8625,
   "biggest_move": {
    "period": "2018-12-19",
    "pct_change": 214689944.37,
@@ -6107,11 +6107,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2461,
+  "n": 2462,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 24.941,
-  "previous": 24.952,
+  "last_period": "2026-12-24",
+  "last": 25.695,
+  "previous": 24.941,
   "highest": {
    "value": 31.544,
    "period": "2024-12-11"
@@ -6120,7 +6120,7 @@
    "value": 10.414,
    "period": "2014-01-06"
   },
-  "median": 18.46,
+  "median": 18.463,
   "biggest_move": {
    "period": "2017-10-16",
    "pct_change": 56.31,
@@ -6134,11 +6134,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "EGP million",
-  "n": 2399,
+  "n": 2400,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 14469.075,
-  "previous": 81710.25,
+  "last_period": "2026-12-24",
+  "last": 11099.925,
+  "previous": 14469.075,
   "highest": {
    "value": 570225000.0,
    "period": "2018-12-19"
@@ -6147,7 +6147,7 @@
    "value": 0.025,
    "period": "2016-09-19"
   },
-  "median": 1200.0,
+  "median": 1200.7875,
   "biggest_move": {
    "period": "2023-08-29",
    "pct_change": 64000300.0,
@@ -6161,11 +6161,11 @@
   "family": "govt",
   "freq": "D",
   "unit": "percent per annum",
-  "n": 2399,
+  "n": 2400,
   "first_period": "2014-01-06",
-  "last_period": "2026-12-23",
-  "last": 25.966,
-  "previous": 26.029,
+  "last_period": "2026-12-24",
+  "last": 25.632,
+  "previous": 25.966,
   "highest": {
    "value": 34.502,
    "period": "2024-03-10"
@@ -6174,7 +6174,7 @@
    "value": 10.4,
    "period": "2016-04-04"
   },
-  "median": 18.348,
+  "median": 18.3525,
   "biggest_move": {
    "period": "2022-12-22",
    "pct_change": 37.44,
