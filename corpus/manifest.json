@@ -1,15 +1,120 @@
 {
  "by_source": {
-  "News": 820,
+  "News": 821,
   "circulars": 410,
   "publications": 1417
  },
- "count": 2647,
+ "count": 2648,
  "date_range": [
   "2002-04-01",
-  "2026-12-17"
+  "2026-12-24"
  ],
  "documents": [
+  {
+   "bytes": 529630,
+   "categories": [
+    "Financial Soundness Indicators"
+   ],
+   "date": "2026-12-24",
+   "id": "9955fd2ef48dde49",
+   "is_file": true,
+   "last_modified": "Thu, 24 Dec 2026 10:24:35 GMT",
+   "local": "corpus/files/9955fd2ef48dde49.pdf",
+   "sha256": "11503da452475e970fb7079b24f44cff4d2f39a7d315f0fd4c89dee856899f9e",
+   "source": "publications",
+   "title": "Financial Soundness Indicators-Top 5",
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/september-2026/financial-soundness-indicators-top-5.pdf"
+  },
+  {
+   "bytes": 530076,
+   "categories": [
+    "Financial Soundness Indicators"
+   ],
+   "date": "2026-12-24",
+   "id": "08481b1a6b83dc6b",
+   "is_file": true,
+   "last_modified": "Thu, 24 Dec 2026 10:15:09 GMT",
+   "local": "corpus/files/08481b1a6b83dc6b.pdf",
+   "sha256": "69361baf23d449a637921154c27da91e61982b6b363f6ab9fffb33efd3194237",
+   "source": "publications",
+   "title": "Financial Soundness Indicators- Top 10",
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/september-2026/financial-soundness-indicators---top-10.pdf"
+  },
+  {
+   "bytes": 529513,
+   "categories": [
+    "Financial Soundness Indicators"
+   ],
+   "date": "2026-12-24",
+   "id": "f56c8088f9bb25d5",
+   "is_file": true,
+   "last_modified": "Thu, 24 Dec 2026 10:17:55 GMT",
+   "local": "corpus/files/f56c8088f9bb25d5.pdf",
+   "sha256": "1d7ba6589da9bcbd54e14aaf61234b2dfb4d8eaba1a0e075ec40a65529d6ebdc",
+   "source": "publications",
+   "title": "Financial Soundness Indicators- Banking sector",
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/september-2026/financial-soundness-indicators--banking-sector.pdf"
+  },
+  {
+   "bytes": 569983,
+   "categories": [
+    "Financial Soundness Indicators"
+   ],
+   "date": "2026-12-24",
+   "id": "67f1026ed61c1c41",
+   "is_file": true,
+   "last_modified": "Thu, 24 Dec 2026 10:13:13 GMT",
+   "local": "corpus/files/67f1026ed61c1c41.pdf",
+   "sha256": "c4ba2c32d560449162cd02f8ffb06e1895f5b6d557c4f6fd60129ed673b9a870",
+   "source": "publications",
+   "title": "Balance Sheet and Income St. - Top 5",
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/september-2026/balance-sheet-and-income-st,-d-,---top-5.pdf"
+  },
+  {
+   "bytes": 563309,
+   "categories": [
+    "Financial Soundness Indicators"
+   ],
+   "date": "2026-12-24",
+   "id": "077ed23f725da98d",
+   "is_file": true,
+   "last_modified": "Thu, 24 Dec 2026 09:48:38 GMT",
+   "local": "corpus/files/077ed23f725da98d.pdf",
+   "sha256": "46d72a09b370cd677df2d8277938583acf45432b85b1db786875729d086e7ba4",
+   "source": "publications",
+   "title": "Balance Sheet and Income St. - Top 10",
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/september-2026/balance-sheet-and-income-st---top-10.pdf"
+  },
+  {
+   "bytes": 567944,
+   "categories": [
+    "Financial Soundness Indicators"
+   ],
+   "date": "2026-12-24",
+   "id": "30ad4f0a4b408a1c",
+   "is_file": true,
+   "last_modified": "Thu, 24 Dec 2026 10:07:34 GMT",
+   "local": "corpus/files/30ad4f0a4b408a1c.pdf",
+   "sha256": "90acf5a1020b6f3d4d4231f89eb462a6d9ccff196ceb7e10f5adff74b5ad7726",
+   "source": "publications",
+   "title": "Balance Sheet and Income St. - Banking Sector",
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/september-2026/balance-sheet-and-income-st,-d-,---banking-sector.pdf"
+  },
+  {
+   "bytes": null,
+   "categories": [
+    "African Cooperation",
+    "Press Release"
+   ],
+   "date": "2026-12-21",
+   "id": "7b2ba4e66468d607",
+   "is_file": false,
+   "local": null,
+   "sha256": null,
+   "source": "News",
+   "title": "Central Bank of Egypt Organizes a Virtual Seminar on \u201cAdvancing Financial Inclusion in Africa\u201d with the Participation of 75 Representatives from African Central Banks",
+   "url": "/en/news-publications/news/2026/12/21/12/47/advancing-financial-inclusion-in-africa"
+  },
   {
    "bytes": 518073,
    "categories": [
@@ -852,7 +957,8 @@
    "sha256": "a84595d7b72205d088db8a1908a69874c7d47c1b4237ffedf077b03d5dbaee0d",
    "source": "publications",
    "title": "Financial Soundness Indicators-Top 5",
-   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/financial-soundness-indicators-top-5.pdf"
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/financial-soundness-indicators-top-5.pdf",
+   "withdrawn_on": "2026-12-27"
   },
   {
    "bytes": 530719,
@@ -867,7 +973,8 @@
    "sha256": "5c5ac65cdf3697ff7b20ea411ea928d5f3b0278b263b0216688feec443ddc923",
    "source": "publications",
    "title": "Financial Soundness Indicators- Top 10",
-   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/financial-soundness-indicators---top-10.pdf"
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/financial-soundness-indicators---top-10.pdf",
+   "withdrawn_on": "2026-12-27"
   },
   {
    "bytes": 478902,
@@ -882,7 +989,8 @@
    "sha256": "934927be41bc2e2943ebb4fbbcf932184dce0fa093830d75c8d5a17931e8e557",
    "source": "publications",
    "title": "Financial Soundness Indicators- Banking sector",
-   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/financial-soundness-indicators--banking-sector.pdf"
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/financial-soundness-indicators--banking-sector.pdf",
+   "withdrawn_on": "2026-12-27"
   },
   {
    "bytes": 536481,
@@ -897,7 +1005,8 @@
    "sha256": "e4c27d9dc8c823c683df82ec2a6983ca533ab2fb6cc7f73c60562723a028fc46",
    "source": "publications",
    "title": "Balance Sheet and Income St. - Top 5",
-   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/balance-sheet-and-income-st,-d-,---top-5.pdf"
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/balance-sheet-and-income-st,-d-,---top-5.pdf",
+   "withdrawn_on": "2026-12-27"
   },
   {
    "bytes": 479172,
@@ -912,7 +1021,8 @@
    "sha256": "70f83936641e412237059f489aea55aaf0b6c9e20804cc1698b7cbb98877b2ad",
    "source": "publications",
    "title": "Balance Sheet and Income St. - Top 10",
-   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/balance-sheet-and-income-st---top-10.pdf"
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/balance-sheet-and-income-st---top-10.pdf",
+   "withdrawn_on": "2026-12-27"
   },
   {
    "bytes": 532822,
@@ -927,7 +1037,8 @@
    "sha256": "5841438302e6ceb13823c9d94c19f6e009f18a4cd41cfd14bc73b43576f5ca81",
    "source": "publications",
    "title": "Balance Sheet and Income St. - Banking Sector",
-   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/balance-sheet-and-income-st,-d-,---banking-sector.pdf"
+   "url": "/-/media/project/cbe/listing/publication/reports-fsi/june-2026/balance-sheet-and-income-st,-d-,---banking-sector.pdf",
+   "withdrawn_on": "2026-12-27"
   },
   {
    "bytes": null,
@@ -20135,13 +20246,13 @@
    "categories": [
     "Interviews, Talks and Speeches"
    ],
-   "changed_on": "2026-12-20",
+   "changed_on": "2026-12-27",
    "date": "2020-08-28",
    "id": "30c445285b9927b9",
    "is_file": true,
-   "last_modified": "Sun, 20 Dec 2026 10:18:36 GMT",
+   "last_modified": "Sun, 27 Dec 2026 11:19:13 GMT",
    "local": "corpus/files/30c445285b9927b9.html",
-   "sha256": "0580fa8367ac9214a200f703d49567930b5020a2346966eb2c09321351d26206",
+   "sha256": "21850031e25fef1ae3ef8576c36b04c5b6123d6b9edc7f4031e17bb95f71ab0f",
    "source": "News",
    "title": "Statement by the Central Bank Governor of Egypt at The African Development Bank Group Annual Meetings 2020",
    "url": "https://am.afdb.org/en/videos/2020-annual-meetings-governor-statement-egypt"
@@ -31451,7 +31562,7 @@
    "date": "2015-07-14",
    "id": "0ceecf520b894b81",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:51:33 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:42:22 GMT",
    "local": "corpus/files/0ceecf520b894b81.pdf",
    "sha256": "56f1cbe76ed6d085257ef70c8466f68e8a0d55a62113a3a0a5c9cec8e7910493",
    "source": "circulars",
@@ -31738,7 +31849,7 @@
    "date": "2015-05-13",
    "id": "c9e1110c1d05f7b1",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 03:40:03 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:42:29 GMT",
    "local": "corpus/files/c9e1110c1d05f7b1.pdf",
    "sha256": "1d939935b1c522cdf58f3a5555da00b8bb4d3673a1224cf1ac557e1b582d6f52",
    "source": "circulars",
@@ -31830,7 +31941,7 @@
    "date": "2015-04-23",
    "id": "eb97378d56fceb1d",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:54:09 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:42:35 GMT",
    "local": "corpus/files/eb97378d56fceb1d.pdf",
    "sha256": "05ec40184baac3193245ac54a3ee12e4b30ac3b387b67f5cf3b11af9e66ecbc4",
    "source": "circulars",
@@ -31890,7 +32001,7 @@
    "date": "2015-04-08",
    "id": "e9bb5ee09ab93b42",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:43:18 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:42:33 GMT",
    "local": "corpus/files/e9bb5ee09ab93b42.pdf",
    "sha256": "150cd2257dba98b2ba2bc6af713a458aa029dae24d6e3b7623ccfec9f435c782",
    "source": "circulars",
@@ -32070,7 +32181,7 @@
    "date": "2015-03-17",
    "id": "d9c08dab04d9003a",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 08:15:43 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:42:37 GMT",
    "local": "corpus/files/d9c08dab04d9003a.pdf",
    "sha256": "eecf04e43b779a44048adce6ee5ac9b40795878edb3015fd461c620234d14e59",
    "source": "circulars",
@@ -32505,7 +32616,7 @@
    "date": "2014-12-22",
    "id": "3241bf9568f68862",
    "is_file": true,
-   "last_modified": "Wed, 18 May 2022 14:25:41 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:42:44 GMT",
    "local": "corpus/files/3241bf9568f68862.pdf",
    "sha256": "04a523c6ca57247290cb11c097dfa6aae19e3aba0a86d53adbd49b99b5c154d2",
    "source": "circulars",
@@ -32717,7 +32828,7 @@
    "date": "2014-11-19",
    "id": "4dbba18b460ceb28",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:00:59 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:43:51 GMT",
    "local": "corpus/files/4dbba18b460ceb28.pdf",
    "sha256": "1e90944b5c053afd6c13638636426356c9c0e8780f7e769f68e677238199b04f",
    "source": "circulars",
@@ -32885,7 +32996,7 @@
    "date": "2014-09-29",
    "id": "4ee4cba5c495a508",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 03:40:03 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:43:56 GMT",
    "local": "corpus/files/4ee4cba5c495a508.pdf",
    "sha256": "1d5a2f440ccb5a0b356227516da220291cc88c4386b906e7c5ff8fa356a18e56",
    "source": "circulars",
@@ -33021,7 +33132,7 @@
    "date": "2014-09-02",
    "id": "0a3c5b5312b168b8",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:50:00 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:43:53 GMT",
    "local": "corpus/files/0a3c5b5312b168b8.pdf",
    "sha256": "8fa35c6142589b3f681b9c526d05d4a9d79cc905adfa3302f3ceb2b25b7b5a62",
    "source": "circulars",
@@ -33142,7 +33253,7 @@
    "date": "2014-08-19",
    "id": "a03ea80ad399b345",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:00:59 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:43:57 GMT",
    "local": "corpus/files/a03ea80ad399b345.pdf",
    "sha256": "d201eadac79f159b1c0daaeb76183d61fb2e79b86103c1d99bedac94911fa72a",
    "source": "circulars",
@@ -33508,7 +33619,7 @@
    "date": "2014-05-12",
    "id": "026f016981ce0c3c",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 08:12:16 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:01 GMT",
    "local": "corpus/files/026f016981ce0c3c.pdf",
    "sha256": "05a4afdb0bd5fa952ae2929f83c742f41f3173fb237b411abced21acc85b3fcf",
    "source": "circulars",
@@ -33796,7 +33907,7 @@
    "date": "2014-03-13",
    "id": "1b7f1f69f71193df",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:54:39 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:04 GMT",
    "local": "corpus/files/1b7f1f69f71193df.pdf",
    "sha256": "aff43269397c0581de9bdbbc795af0740654ba6003027a14ab6e18dd9d907d30",
    "source": "circulars",
@@ -33978,7 +34089,7 @@
    "date": "2014-02-19",
    "id": "963e684962c5fa12",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:52:51 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:05 GMT",
    "local": "corpus/files/963e684962c5fa12.pdf",
    "sha256": "ef9c5d67d5540338c8742ad09dacd6165b449e11eb52d7b2e920059dddfbcfbc",
    "source": "circulars",
@@ -34299,7 +34410,7 @@
    "date": "2013-10-02",
    "id": "f2baacdb5e82c261",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 03:40:03 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:07 GMT",
    "local": "corpus/files/f2baacdb5e82c261.pdf",
    "sha256": "4779c81a198d8755fd7db93e41b9c79a7bca51c5a4f00ea73941400f8f8fdd38",
    "source": "circulars",
@@ -34637,7 +34748,7 @@
    "date": "2013-05-09",
    "id": "42c6443b3d9ba64b",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:03:51 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:10 GMT",
    "local": "corpus/files/42c6443b3d9ba64b.pdf",
    "sha256": "d2480dfb0a692eea8f732901655be770a84a55997fb6e4a877c398deb6ecd5ba",
    "source": "circulars",
@@ -34911,7 +35022,7 @@
    "date": "2013-02-04",
    "id": "d7b29583bd24ae08",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 06:00:50 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:18 GMT",
    "local": "corpus/files/d7b29583bd24ae08.pdf",
    "sha256": "e68e96433b185923123beb3d0422dbe93cc6bef5d00071057ecc76594d9aab0a",
    "source": "circulars",
@@ -35003,7 +35114,7 @@
    "date": "2013-01-14",
    "id": "bc2761cc96be3194",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:55:13 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:19 GMT",
    "local": "corpus/files/bc2761cc96be3194.pdf",
    "sha256": "388f009a24a94e4a893bd2a34c510c56a257e42c64a11b283be56fe195df2c18",
    "source": "circulars",
@@ -35109,7 +35220,7 @@
    "date": "2012-12-29",
    "id": "fa64999744c9ced5",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:01:55 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:21 GMT",
    "local": "corpus/files/fa64999744c9ced5.pdf",
    "sha256": "401b51fc6c7dce17db8c23978d3de2603f5dc0b8dc9a4757fb1566b14a212f14",
    "source": "circulars",
@@ -35201,7 +35312,7 @@
    "date": "2012-11-06",
    "id": "de2289c1cb0fc634",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:02:43 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:22 GMT",
    "local": "corpus/files/de2289c1cb0fc634.pdf",
    "sha256": "4d5d11559b7f553c0ad4c1f46bb4f0f5f478193e99480cec907a88e3d0bd6c6f",
    "source": "circulars",
@@ -35465,7 +35576,7 @@
    "date": "2012-05-22",
    "id": "e00a941eafd67305",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:02:43 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:23 GMT",
    "local": "corpus/files/e00a941eafd67305.pdf",
    "sha256": "50ef6f25a012aa865bc1f54963998775e9ae8d2298ba19f6384b78239bf1295e",
    "source": "circulars",
@@ -35588,7 +35699,7 @@
    "date": "2012-03-22",
    "id": "ded6e1251f9fedfc",
    "is_file": true,
-   "last_modified": "Wed, 18 May 2022 13:37:41 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:25 GMT",
    "local": "corpus/files/ded6e1251f9fedfc.pdf",
    "sha256": "f160b5c24be75dc9ae4d7c7aae788f6032a54b60a3e745cdbc548c92ee5c3ad6",
    "source": "circulars",
@@ -35848,7 +35959,7 @@
    "date": "2011-12-28",
    "id": "5f34729cbc8604c2",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:02:42 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:28 GMT",
    "local": "corpus/files/5f34729cbc8604c2.pdf",
    "sha256": "6bd34886efc75203a0fc50f1212742c0610fa35b17c42a3f55ed7687bbdc1e59",
    "source": "circulars",
@@ -36019,7 +36130,7 @@
    "date": "2011-08-23",
    "id": "10672364cecab66f",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 05:01:55 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:29 GMT",
    "local": "corpus/files/10672364cecab66f.pdf",
    "sha256": "d2a67cf8e7bb45a32a5c377dca6a7952900a7ed5c967aec63e62f439755e47f2",
    "source": "circulars",
@@ -36112,7 +36223,7 @@
    "date": "2011-06-13",
    "id": "923ab985cfc8f491",
    "is_file": true,
-   "last_modified": "Thu, 19 May 2022 08:12:39 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:31 GMT",
    "local": "corpus/files/923ab985cfc8f491.pdf",
    "sha256": "e91d3b3850a31308db5ae12bf1cfc9bdf0ad7485de66c7c2722a6fd46a069e73",
    "source": "circulars",
@@ -37684,7 +37795,7 @@
    "date": "2009-01-25",
    "id": "3d82c93f362c379a",
    "is_file": true,
-   "last_modified": "Wed, 18 May 2022 10:51:11 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:41 GMT",
    "local": "corpus/files/3d82c93f362c379a.pdf",
    "sha256": "1fa71cc44cf710a6e62355c32104c546e394211c92c6b65b3b8916d1a3fea212",
    "source": "circulars",
@@ -37943,7 +38054,7 @@
    "date": "2008-06-05",
    "id": "992a4d9447e345c1",
    "is_file": true,
-   "last_modified": "Wed, 18 May 2022 11:35:11 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:43 GMT",
    "local": "corpus/files/992a4d9447e345c1.pdf",
    "sha256": "58e694a97a08da4484812bc7da45892cd5fbf919fee52ff9289b2c263c80baaf",
    "source": "circulars",
@@ -38049,7 +38160,7 @@
    "date": "2008-03-31",
    "id": "9ac3be531e8d7069",
    "is_file": true,
-   "last_modified": "Wed, 18 May 2022 13:08:05 GMT",
+   "last_modified": "Tue, 19 Apr 2022 09:44:47 GMT",
    "local": "corpus/files/9ac3be531e8d7069.pdf",
    "sha256": "28740f70d3313b0beac9e09d50815902ad100b77153ca82c6e57ca2ed5d3e81e",
    "source": "circulars",
@@ -39868,5 +39979,5 @@
    "url": "/-/media/project/cbe/listing/research/volumes/vol-43-no_62_en.pdf"
   }
  ],
- "withdrawn": 1
+ "withdrawn": 7
 }

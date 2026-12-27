@@ -1,10 +1,9 @@
 {
- "extracted": 3,
- "pages": 18,
+ "extracted": 6,
+ "pages": 6,
  "by_language": {
-  "en": 1,
-  "unknown": 1,
-  "ar": 1
+  "mixed": 3,
+  "en": 3
  },
  "needs_ocr_count": 0,
  "needs_ocr": [],

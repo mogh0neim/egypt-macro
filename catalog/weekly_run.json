@@ -1,23 +1,23 @@
 {
  "documents": {
   "check_failed": 2,
-  "checked_at": "2026-12-20T10:41:15+00:00",
+  "checked_at": "2026-12-27T11:45:28+00:00",
   "files": 2137,
   "replaced": 1,
-  "withdrawn": 1
+  "withdrawn": 7
  },
  "excel": {
   "check_failed": 0,
-  "checked_at": "2026-12-20T10:00:21+00:00",
+  "checked_at": "2026-12-27T10:59:00+00:00",
   "files": 981,
   "replaced": 0,
   "withdrawn": 27
  },
  "sdds": {
   "check_failed": 0,
-  "checked_at": "2026-12-20T10:02:55+00:00",
+  "checked_at": "2026-12-27T11:01:23+00:00",
   "files": 15,
-  "replaced": 12,
+  "replaced": 0,
   "withdrawn": 0
  }
 }
